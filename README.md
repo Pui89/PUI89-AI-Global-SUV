@@ -415,3 +415,22 @@ Use only approved existing vehicle cameras and qualified interfaces. Recovery is
 Current AI Global SUV research preferences are **RWD-first with AWD capability**, **Full HEV (not PHEV)** and a **700 mm wading-depth target**. These are research preferences/targets only, not a selected production platform, verified engineering specification, tested water-crossing capability or certification. AI remains advisory; no autonomous steering, throttle or braking is implied.
 
 Verified prototype cost remains **TBD** until the scope is fixed (for example, a removable advisory-only sensor/compute kit on a compatible existing vehicle or bench rig), and exact automotive-grade components, interface permissions, origin evidence and dated quotations are recorded. See the [six-product BOM and cost framework](https://github.com/Pui89/PUI89-Research/blob/main/docs/PROTOTYPE_BOM_AND_COST_FRAMEWORK.md).
+
+
+## Responsible Product Design
+
+PUI89 AI Global SUV is an AI-assisted vehicle concept. The human driver retains full responsibility and direct control of vehicle movement.
+
+- **Driver authority:** AI may provide advisory information and warnings only. It must not command steering, throttle, braking or propulsion.
+- **Uncertainty and road-water risk:** clearly report unknown or unreliable road, weather and water-depth information. Unknown water conditions mean **unknown — do not enter**; never infer a safe crossing from AI output alone.
+- **Independent vehicle protections:** AI advisory functions must not bypass, replace or interfere with OEM safety systems, driver controls or required vehicle protections.
+- **Privacy and data use:** vehicle and occupant data must be limited to authorised purposes and handled under the product's privacy requirements.
+- **Evidence honesty:** RWD-first/AWD-capable, Full HEV and 700 mm wading depth are research preferences/targets, not validated production specifications or tested capabilities.
+
+| Evidence area | Current status | Evidence rule |
+|---|---|---|
+| Responsible requirements | DOCUMENTED | This README and linked driver-control/safety/privacy requirements |
+| Responsible-feature implementation | NOT YET VERIFIED | Requires approved interface and vehicle-system integration evidence |
+| Responsible-feature testing | NOT YET VERIFIED | Requires recorded bench, vehicle and human-factors test results |
+
+Do not infer IMPLEMENTED or TESTED from vehicle concept artwork, proposed interfaces or research targets.
