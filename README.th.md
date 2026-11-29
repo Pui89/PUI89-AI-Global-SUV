@@ -233,6 +233,10 @@ AI ของ SUV ให้คำแนะนำเท่านั้น ไม�
 
 กำหนดระบบรับรู้รอบรถสำหรับแจ้งเตือนผู้ขับขี่เกี่ยวกับรถ คน และสิ่งกีดขวาง โดยคำนึงถึงมุมอับและสภาพถนน ผู้ขับขี่ยังคงควบคุมรถทั้งหมด ดู [360° Intelligence Profile v1.0](docs/PUI89_360_DEGREE_INTELLIGENCE_PROFILE_V1.0.md) และ [สถาปัตยกรรมกลาง](https://github.com/Pui89/PUI89-Shared-AI-Core/blob/main/docs/PUI89_360_DEGREE_INTELLIGENCE_V1.0.md) **สถานะ: Proposed** ยังไม่มีการติดตั้งเซนเซอร์หรือทดสอบบนถนน
 
+## โครงการ Dataset และ Benchmark
+
+[โครงการ Dataset และ Benchmark สำหรับ PUI89 AI Global SUV v1.0](docs/PUI89_AI_GLOBAL_SUV_DATASET_AND_BENCHMARK_PROGRAMME_V1.0_TH.md) กำหนดงาน AI Perception การตรวจสอบใบอนุญาต Dataset การแบ่ง Train/Validation/Test ตาม Sequence ตัวชี้วัด และ Workflow ต้นทุนต่ำด้วย ChatGPT + GitHub ([English](docs/PUI89_AI_GLOBAL_SUV_DATASET_AND_BENCHMARK_PROGRAMME_V1.0.md)) **สถานะ: SPECIFIED** ยังไม่มีการดาวน์โหลด Dataset ฝึกโมเดล หรือรัน Benchmark
+
 
 ## การตรวจสอบคุณสมบัติด้านสภาพแวดล้อม วัสดุ และความปลอดภัย
 
