@@ -2,6 +2,8 @@
 
 [English](README.md) · [ภาษาไทย](README.th.md)
 
+> **PUI89 engineering standard:** [Simple, Safe and Professional](https://github.com/Pui89/Pui89.github.io/blob/main/docs/PUI89_SIMPLE_SAFE_PROFESSIONAL_STANDARD.md) — shared guidance for usability, safety, evidence, privacy and maintainable engineering.
+
 
 **Engineering a global-market SUV concept around original PUI89 vehicle intelligence, human-centred safety and evidence-led development.**
 
