@@ -28,3 +28,12 @@ Checked 2026-12-02. Candidate only; no image downloaded or accepted.
 - Although the page states CC BY 4.0, it explicitly says the images were captured in China. Reject under PUI89's no-China-origin dataset rule; do not download.
 
 Gate: 0 accepted / 0 downloaded / 0 hashed / 0 perception runs.
+
+## New multimodal dataset lead — Zenseact Edge AnnotationZ (2026-12-02)
+- Official dataset information: https://www.ai.se/en/research-innovation/technology-infrastructure/datasets/zenseact-edge-annotatationz-dataset
+- Dataset is part of Zenseact Open Dataset; owner Zenseact AB. Source/company origin Sweden. Capture area: around Warsaw, Poland (as stated by AI Sweden dataset page).
+- 6,666 real traffic sequences; each includes three consecutive 8MP RGB images at 30 Hz, corresponding LiDAR, high-precision GPS/OXTS and vehicle-bus data (including IMU, velocity/acceleration, steering-wheel and brake-pedal signals). Annotated road/object tasks are described.
+- Licence: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/ ; retain Zenseact's full required privacy/use notice. Face/plate anonymization is described by AI Sweden.
+- Intended use: road-hazard perception and sensor-fusion evaluation only; no vehicle actuation and no PUI89 SUV prototype claim.
+- Access requires a request to Zenseact; no contact or account creation is authorized. ShareAlike, exact release/file terms and selected-frame rights review remain open.
+- Decision: DISCOVERED / SOURCE VERIFIED / LICENCE VERIFIED / RIGHTS REVIEW REQUIRED / ACCESS BLOCKED / NOT DOWNLOADED. No local hashes or inference.
