@@ -427,3 +427,16 @@ Verified prototype cost remains **TBD** until the scope is fixed (for example, a
 - [Existing Hugging Face model integration notes](docs/HUGGING_FACE_MODEL_INTEGRATION.md)
 
 **Resource rule:** free access is not commercial permission. Verify exact files, upstream source authority, licence, commercial ML rights, non-China origin/control and dependencies before use. Free local compute only; no paid API, subscription or hosted GPU.
+
+## Canonical Q1 Research Topics & Academic Collaboration
+
+The two candidate studies for PUI89 AI Global SUV are maintained in the central PUI89-Research register. Scope is driver-assistance research and advisory warnings only; no autonomous steering, throttle or braking. These are proposed topics, not confirmed novelty or completed experiments.
+
+1. **V01 — Evidence-Grounded, Uncertainty-Aware Multimodal Temporal World Modeling for Predictive Road-Hazard Intelligence**
+2. **V02 — ECHO-Safe: Evidence-Conditioned Self-Challenging Intelligence for Reliable Road-Hazard Warnings**
+
+- [Canonical 12-topic Q1 portfolio and lecturer collaboration framework](https://github.com/Pui89/PUI89-Research/blob/main/docs/q1-publication/PUI89_12_TOPIC_Q1_RESEARCH_AND_COLLABORATION_FRAMEWORK_2026-12-05.md)
+- [SUV end-to-end research plan](https://github.com/Pui89/PUI89-Research/blob/main/docs/q1-publication/end-to-end/05-ai-robot-car.md)
+- [Six-project study blueprints](https://github.com/Pui89/PUI89-Research/blob/main/docs/q1-publication/PROJECT_STUDY_BLUEPRINTS.md)
+
+Topic IDs and titles above follow the central register. Lecturer participation and authorship remain unconfirmed until explicitly agreed.
