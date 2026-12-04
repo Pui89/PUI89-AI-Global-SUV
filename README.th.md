@@ -233,6 +233,10 @@ AI ของ SUV ให้คำแนะนำเท่านั้น ไม�
 
 กำหนดระบบรับรู้รอบรถสำหรับแจ้งเตือนผู้ขับขี่เกี่ยวกับรถ คน และสิ่งกีดขวาง โดยคำนึงถึงมุมอับและสภาพถนน ผู้ขับขี่ยังคงควบคุมรถทั้งหมด ดู [360° Intelligence Profile v1.0](docs/PUI89_360_DEGREE_INTELLIGENCE_PROFILE_V1.0.md) และ [สถาปัตยกรรมกลาง](https://github.com/Pui89/PUI89-Shared-AI-Core/blob/main/docs/PUI89_360_DEGREE_INTELLIGENCE_V1.0.md) **สถานะ: Proposed** ยังไม่มีการติดตั้งเซนเซอร์หรือทดสอบบนถนน
 
+## โครงการ Dataset และ Benchmark
+
+[โครงการ Dataset และ Benchmark สำหรับ PUI89 AI Global SUV v1.0](docs/PUI89_AI_GLOBAL_SUV_DATASET_AND_BENCHMARK_PROGRAMME_V1.0_TH.md) กำหนดงาน AI Perception การตรวจสอบใบอนุญาต Dataset การแบ่ง Train/Validation/Test ตาม Sequence ตัวชี้วัด และ Workflow ต้นทุนต่ำด้วย ChatGPT + GitHub ([English](docs/PUI89_AI_GLOBAL_SUV_DATASET_AND_BENCHMARK_PROGRAMME_V1.0.md)) **สถานะ: SPECIFIED** ยังไม่มีการดาวน์โหลด Dataset ฝึกโมเดล หรือรัน Benchmark
+
 
 ## การตรวจสอบคุณสมบัติด้านสภาพแวดล้อม วัสดุ และความปลอดภัย
 
@@ -282,3 +286,8 @@ Console สำหรับผู้ขับขี่ที่เสนอจะ
 ความต้องการวิจัยปัจจุบันของ AI Global SUV คือ **RWD-first พร้อมความสามารถ AWD**, **Full HEV (ไม่ใช่ PHEV)** และ **เป้าหมายระยะลุยน้ำ 700 มม.** ทั้งหมดเป็นเพียงความต้องการ/เป้าหมายการวิจัย ไม่ใช่แพลตฟอร์มผลิตจริงที่เลือกแล้ว ข้อกำหนดทางวิศวกรรมที่ตรวจสอบแล้ว ความสามารถลุยน้ำที่ผ่านการทดสอบ หรือการรับรอง AI ยังคงทำหน้าที่ให้คำแนะนำเท่านั้น ไม่ได้หมายถึงการควบคุมพวงมาลัย คันเร่ง หรือเบรกอัตโนมัติ
 
 ต้นทุนต้นแบบที่ตรวจสอบได้ยังเป็น **TBD** จนกว่าจะกำหนดขอบเขตให้ชัดเจน (เช่น ชุดเซนเซอร์/คอมพิวเตอร์แบบถอดได้บนรถเดิมที่เข้ากันได้หรือแท่นทดสอบ) และบันทึกชิ้นส่วนเกรดยานยนต์ สิทธิ์การเชื่อมต่อ หลักฐานแหล่งกำเนิด และใบเสนอราคาที่มีวันที่ ดู [กรอบ BOM และต้นทุน 6 ผลิตภัณฑ์](https://github.com/Pui89/PUI89-Research/blob/main/docs/PROTOTYPE_BOM_AND_COST_FRAMEWORK.th.md)
+
+
+## ทะเบียนสิทธิ์ Dataset และสื่อเชิงพาณิชย์
+
+ดู [Commercial Dataset & Media Rights Register v1.0](docs/PUI89_AI_GLOBAL_SUV_COMMERCIAL_DATASET_MEDIA_RIGHTS_REGISTER_V1.0.md) และ [ฉบับภาษาไทย](docs/PUI89_AI_GLOBAL_SUV_COMMERCIAL_DATASET_MEDIA_RIGHTS_REGISTER_V1.0_TH.md) ซึ่งแยกข้อมูล AI ที่ใช้เชิงพาณิชย์ได้ออกจากสื่อเพื่อการตลาด ระบุ Dataset ที่มีข้อจำกัด และช่องว่างข้อมูลถนนน้ำท่วมที่ยังไม่มีสิทธิ์ชัดเจน ขณะนี้ยังไม่มีการดาวน์โหลดหรือฝึกโมเดล

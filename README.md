@@ -147,6 +147,10 @@ Read the full [Luxury, Serviceability & Global Parts Strategy v1.0](docs/PUI89_G
 
 **Next evidence gates:** (1) establish a traceable Vehicle Requirements & Decision Register; (2) run SUV-specific Shared AI Core contract conformance against exact pinned commits; (3) test synthetic road-context, flood-uncertainty, sensor-fault and conflicting-observation cases; (4) review sensor, compute, privacy, safety and supplier-provenance decisions before considering hardware integration.
 
+## Dataset & Benchmark Programme
+
+The [PUI89 AI Global SUV Dataset & Benchmark Programme v1.0](docs/PUI89_AI_GLOBAL_SUV_DATASET_AND_BENCHMARK_PROGRAMME_V1.0.md) defines AI perception tasks, dataset licensing gates, sequence-level train/validation/test splits, evaluation metrics and the low-cost ChatGPT + GitHub workflow. [ภาษาไทย](docs/PUI89_AI_GLOBAL_SUV_DATASET_AND_BENCHMARK_PROGRAMME_V1.0_TH.md). Status: SPECIFIED; no dataset download, model training or benchmark run is claimed.
+
 ## Existing project documentation
 
 - [Automotive AI compute and sensor architecture](docs/SUV_AUTOMOTIVE_AI_COMPUTE_AND_SENSOR_ARCHITECTURE_V1.0.md)
@@ -415,3 +419,8 @@ Use only approved existing vehicle cameras and qualified interfaces. Recovery is
 Current AI Global SUV research preferences are **RWD-first with AWD capability**, **Full HEV (not PHEV)** and a **700 mm wading-depth target**. These are research preferences/targets only, not a selected production platform, verified engineering specification, tested water-crossing capability or certification. AI remains advisory; no autonomous steering, throttle or braking is implied.
 
 Verified prototype cost remains **TBD** until the scope is fixed (for example, a removable advisory-only sensor/compute kit on a compatible existing vehicle or bench rig), and exact automotive-grade components, interface permissions, origin evidence and dated quotations are recorded. See the [six-product BOM and cost framework](https://github.com/Pui89/PUI89-Research/blob/main/docs/PROTOTYPE_BOM_AND_COST_FRAMEWORK.md).
+
+
+## Commercial Dataset & Media Rights Register
+
+See the [Commercial Dataset & Media Rights Register v1.0](docs/PUI89_AI_GLOBAL_SUV_COMMERCIAL_DATASET_MEDIA_RIGHTS_REGISTER_V1.0.md) and [Thai version](docs/PUI89_AI_GLOBAL_SUV_COMMERCIAL_DATASET_MEDIA_RIGHTS_REGISTER_V1.0_TH.md). It separates commercial-use AI data from marketing-only media, flags restricted datasets, and records the unresolved flood-road data gap. No data has been downloaded or trained.
