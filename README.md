@@ -415,3 +415,15 @@ Use only approved existing vehicle cameras and qualified interfaces. Recovery is
 Current AI Global SUV research preferences are **RWD-first with AWD capability**, **Full HEV (not PHEV)** and a **700 mm wading-depth target**. These are research preferences/targets only, not a selected production platform, verified engineering specification, tested water-crossing capability or certification. AI remains advisory; no autonomous steering, throttle or braking is implied.
 
 Verified prototype cost remains **TBD** until the scope is fixed (for example, a removable advisory-only sensor/compute kit on a compatible existing vehicle or bench rig), and exact automotive-grade components, interface permissions, origin evidence and dated quotations are recorded. See the [six-product BOM and cost framework](https://github.com/Pui89/PUI89-Research/blob/main/docs/PROTOTYPE_BOM_AND_COST_FRAMEWORK.md).
+
+## Reinforcement Learning & Research Links
+
+**Status: proposed simulation research direction only.** RL may be investigated for selecting the timing and priority of driver warnings, sensor-attention scheduling and uncertainty-aware advisory decisions in simulated road scenarios. It must not control steering, throttle or braking, and must not be described as autonomous driving.
+
+- [Hugging Face — OpenDriveLab SimScale](https://huggingface.co/datasets/OpenDriveLab/SimScale) — simulation research lead only; exact licence, source provenance, origin and commercial-use rights remain **HOLD**.
+- [PUI89-Research — six-project Q1 publication programme](https://github.com/Pui89/PUI89-Research/tree/main/docs/q1-publication)
+- [Six-project study blueprints](https://github.com/Pui89/PUI89-Research/blob/main/docs/q1-publication/PROJECT_STUDY_BLUEPRINTS.md)
+- [End-to-end research plans](https://github.com/Pui89/PUI89-Research/tree/main/docs/q1-publication/end-to-end)
+- [Existing Hugging Face model integration notes](docs/HUGGING_FACE_MODEL_INTEGRATION.md)
+
+**Resource rule:** free access is not commercial permission. Verify exact files, upstream source authority, licence, commercial ML rights, non-China origin/control and dependencies before use. Free local compute only; no paid API, subscription or hosted GPU.
