@@ -449,14 +449,18 @@ Topic IDs and titles above follow the central register. Lecturer participation a
 
 Handbook status is SPECIFIED. It defines labels and review rules; it does not mean data has been acquired, annotated, tested or validated.
 
-## 2027–2028 engineering upgrade direction
+## 2027–2028 Unified System Upgrade
 
-The current preferred research direction is a **five-seat luxury SUV with a petrol-primary Full HEV powertrain, RWD-first architecture and AWD capability under study**. Full HEV is not PHEV. Earlier 2.0L/2.5L engine references and vehicle mass, payload, GVWR, wading and climate figures remain research/design targets unless explicitly supported by a signed-off specification and test evidence; do not present them as selected production specifications or certified capability.
+### Shared PUI89 engineering systems
+Use the common 12-system architecture: multimodal perception; evidence-grounded world model; calibrated uncertainty and abstention; predictive intelligence; adaptive planning; independent safety and verification; fault detection and recovery; energy intelligence; human–machine interaction; cybersecurity and privacy; diagnostics and maintainability; and evidence-led validation. These are shared platform capabilities, not additional products. Integration remains PROPOSED/SPECIFIED until evidenced.
 
-AI priorities: evidence-grounded multimodal temporal world modelling for predictive road and flood hazards, calibrated uncertainty, conservative warnings and human decision support. **AI is advisory-only** and must not directly command steering, throttle or braking. Engineering priorities also include lifetime reliability, global serviceability, modular diagnostics, climate/water-ingress durability, energy and battery management, cabin comfort/privacy, and digital-twin-supported verification. No vehicle prototype, road validation, fuel economy, safety rating or regulatory approval is claimed.
+### AI Global SUV-specific engineering priorities
+Preserve the five-seat luxury SUV direction with petrol-primary Full HEV, RWD-first architecture and AWD capability under study; Full HEV is not PHEV. Keep AI advisory-only: it must not directly command steering, throttle or braking. Develop evidence-grounded multimodal temporal world modelling for road/flood hazards, calibrated uncertainty and conservative warnings, all-terrain condition awareness, HEV energy optimization, battery/thermal health monitoring, predictive maintenance, climate and water-ingress durability, modular diagnostics, global serviceability, cabin comfort/privacy and digital-twin-supported verification. Previously discussed engine, mass, payload, GVWR, wading and climate figures remain targets unless formally specified and tested.
 
-## 2027–2028 engineering upgrade direction
+### Research topics
 
-The current preferred research direction is a **five-seat luxury SUV with a petrol-primary Full HEV powertrain, RWD-first architecture and AWD capability under study**. Full HEV is not PHEV. Earlier 2.0L/2.5L engine references and vehicle mass, payload, GVWR, wading and climate figures remain research/design targets unless supported by an approved specification and test evidence; do not present them as selected production specifications or certified capability.
+- **Paper 1 (working title recovered; verify against original sent copy):** Evidence-Grounded, Uncertainty-Aware Multimodal Temporal World Modeling for Predictive Road-Hazard Intelligence.
+- **Paper 2:** ECHO-Safe Evidence-Conditioned Self-Challenging Intelligence
 
-AI priorities: evidence-grounded multimodal temporal world modelling for predictive road and flood hazards, calibrated uncertainty, conservative warnings and human decision support. **AI is advisory-only** and must not directly command steering, throttle or braking. Engineering priorities also include lifetime reliability, global serviceability, modular diagnostics, climate/water-ingress durability, energy and battery management, cabin comfort/privacy, and digital-twin-supported verification. No vehicle prototype, road validation, fuel economy, safety rating or regulatory approval is claimed.
+### Evaluation gates
+Define scenario coverage for dry/wet roads, low visibility, road debris and flood-related uncertainty; evaluate detection/forecast precision and recall, lead time, calibration, false-warning rate, abstention quality and robustness across sensors. Separately assess HEV energy models, thermal/battery estimates, service diagnostics, water-ingress and durability plans. Use simulation and controlled component/vehicle tests only when suitable hardware exists. No vehicle prototype, road validation, fuel economy, safety rating, certified wading or regulatory approval is claimed.
