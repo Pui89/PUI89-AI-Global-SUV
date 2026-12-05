@@ -448,3 +448,9 @@ Topic IDs and titles above follow the central register. Lecturer participation a
 - [Thai Annotation Handbook v1.0](docs/evidence/PUI89_ANNOTATION_HANDBOOK_v1.th.md)
 
 Handbook status is SPECIFIED. It defines labels and review rules; it does not mean data has been acquired, annotated, tested or validated.
+
+## 2027–2028 engineering upgrade direction
+
+The current preferred research direction is a **five-seat luxury SUV with a petrol-primary Full HEV powertrain, RWD-first architecture and AWD capability under study**. Full HEV is not PHEV. Earlier 2.0L/2.5L engine references and vehicle mass, payload, GVWR, wading and climate figures remain research/design targets unless explicitly supported by a signed-off specification and test evidence; do not present them as selected production specifications or certified capability.
+
+AI priorities: evidence-grounded multimodal temporal world modelling for predictive road and flood hazards, calibrated uncertainty, conservative warnings and human decision support. **AI is advisory-only** and must not directly command steering, throttle or braking. Engineering priorities also include lifetime reliability, global serviceability, modular diagnostics, climate/water-ingress durability, energy and battery management, cabin comfort/privacy, and digital-twin-supported verification. No vehicle prototype, road validation, fuel economy, safety rating or regulatory approval is claimed.
