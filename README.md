@@ -458,8 +458,9 @@ Use the common 12-system architecture: multimodal perception; evidence-grounded 
 Preserve the five-seat luxury SUV direction with petrol-primary Full HEV, RWD-first architecture and AWD capability under study; Full HEV is not PHEV. Keep AI advisory-only: it must not directly command steering, throttle or braking. Develop evidence-grounded multimodal temporal world modelling for road/flood hazards, calibrated uncertainty and conservative warnings, all-terrain condition awareness, HEV energy optimization, battery/thermal health monitoring, predictive maintenance, climate and water-ingress durability, modular diagnostics, global serviceability, cabin comfort/privacy and digital-twin-supported verification. Previously discussed engine, mass, payload, GVWR, wading and climate figures remain targets unless formally specified and tested.
 
 ### Research topics
-- **Topic 9:** Evidence-Grounded Multimodal Temporal World Modeling for Predictive Road-Hazard Intelligence.
-- **Topic 10:** ECHO-Safe Evidence-Conditioned Self-Challenging Intelligence.
+
+- **Paper 1 (working title recovered; verify against original sent copy):** Evidence-Grounded, Uncertainty-Aware Multimodal Temporal World Modeling for Predictive Road-Hazard Intelligence.
+- **Paper 2:** ECHO-Safe Evidence-Conditioned Self-Challenging Intelligence
 
 ### Evaluation gates
 Define scenario coverage for dry/wet roads, low visibility, road debris and flood-related uncertainty; evaluate detection/forecast precision and recall, lead time, calibration, false-warning rate, abstention quality and robustness across sensors. Separately assess HEV energy models, thermal/battery estimates, service diagnostics, water-ingress and durability plans. Use simulation and controlled component/vehicle tests only when suitable hardware exists. No vehicle prototype, road validation, fuel economy, safety rating, certified wading or regulatory approval is claimed.
