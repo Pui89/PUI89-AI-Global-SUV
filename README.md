@@ -467,3 +467,10 @@ AI priorities: evidence-grounded multimodal temporal world modelling for predict
 ![PUI89 AI Global SUV 4D time-sequenced concept visualization](assets/images/pui89-global-suv-4d-concept-sequence.svg)
 
 This 4D visual is a **concept storyboard**: a product/system concept shown across four ordered states (3D concept + time dimension). It is not a literal fourth spatial dimension, animated simulation, measured trajectory, physical prototype or verified performance result. The sequence communicates the intended workflow only; hardware geometry, timing, sensor behaviour and performance remain subject to engineering design and validation. **CONCEPT VISUALIZATION — NOT VALIDATED TEST EVIDENCE.**
+
+
+## 4D Product Visualization — Concept Sequence
+
+![PUI89 AI Global SUV 4D time-sequenced concept visualization](assets/images/pui89-global-suv-4d-concept-sequence.svg)
+
+This 4D visual is a **concept storyboard**: a product/system concept shown across four ordered states (3D concept + time dimension). It is not a literal fourth spatial dimension, animated simulation, measured trajectory, physical prototype or verified performance result. The sequence communicates the intended workflow only; hardware geometry, timing, sensor behaviour and performance remain subject to engineering design and validation. **CONCEPT VISUALIZATION — NOT VALIDATED TEST EVIDENCE.**
