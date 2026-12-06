@@ -460,3 +460,10 @@ AI priorities: evidence-grounded multimodal temporal world modelling for predict
 The current preferred research direction is a **five-seat luxury SUV with a petrol-primary Full HEV powertrain, RWD-first architecture and AWD capability under study**. Full HEV is not PHEV. Earlier 2.0L/2.5L engine references and vehicle mass, payload, GVWR, wading and climate figures remain research/design targets unless supported by an approved specification and test evidence; do not present them as selected production specifications or certified capability.
 
 AI priorities: evidence-grounded multimodal temporal world modelling for predictive road and flood hazards, calibrated uncertainty, conservative warnings and human decision support. **AI is advisory-only** and must not directly command steering, throttle or braking. Engineering priorities also include lifetime reliability, global serviceability, modular diagnostics, climate/water-ingress durability, energy and battery management, cabin comfort/privacy, and digital-twin-supported verification. No vehicle prototype, road validation, fuel economy, safety rating or regulatory approval is claimed.
+
+
+## 4D Product Visualization — Concept Sequence
+
+![PUI89 AI Global SUV 4D time-sequenced concept visualization](assets/images/pui89-global-suv-4d-concept-sequence.svg)
+
+This 4D visual is a **concept storyboard**: a product/system concept shown across four ordered states (3D concept + time dimension). It is not a literal fourth spatial dimension, animated simulation, measured trajectory, physical prototype or verified performance result. The sequence communicates the intended workflow only; hardware geometry, timing, sensor behaviour and performance remain subject to engineering design and validation. **CONCEPT VISUALIZATION — NOT VALIDATED TEST EVIDENCE.**
