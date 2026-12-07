@@ -37,7 +37,7 @@ The customer experience is a core design requirement—not a marketing claim. Th
 
 **Evidence caption:** distinguish manufacturer reference, PUI89 concept render, simulation and verified test evidence. Do not imply crash-test ratings, ADAS performance, road legality, range or production readiness without authoritative evidence.
 
-**Image source & licence:** prefer [Wikimedia Commons](https://commons.wikimedia.org/) and [Pexels](https://www.pexels.com/). Record source page, creator, asset URL, exact licence, attribution, access date and modifications. Check trademark, publicity, commercial-use and derivative-work restrictions before publishing.
+**Image source & licence:** Image platforms are discovery sources only; neither is blanket-approved. Use an asset only after verifying its exact commercial-use, derivative-work and redistribution rights. Record source page, creator, asset URL, exact licence, attribution, access date and modifications. Check trademark, publicity, commercial-use and derivative-work restrictions before publishing.
 
 ## Product direction
 
@@ -474,3 +474,16 @@ This 4D visual is a **concept storyboard**: a product/system concept shown acros
 ![PUI89 AI Global SUV 4D time-sequenced concept visualization](assets/images/pui89-global-suv-4d-concept-sequence.svg)
 
 This 4D visual is a **concept storyboard**: a product/system concept shown across four ordered states (3D concept + time dimension). It is not a literal fourth spatial dimension, animated simulation, measured trajectory, physical prototype or verified performance result. The sequence communicates the intended workflow only; hardware geometry, timing, sensor behaviour and performance remain subject to engineering design and validation. **CONCEPT VISUALIZATION — NOT VALIDATED TEST EVIDENCE.**
+
+
+## Recommended next milestone — road-hazard perception evidence
+
+Prioritise a bounded, advisory-only AI research demonstrator before adding vehicle-control features or broad platform claims.
+
+- Define one hazard taxonomy (for example, standing water, flooded-road boundary, debris and low-visibility conditions), annotation rules and an explicit UNKNOWN/ABSTAIN state.
+- Build a rights-cleared, commercially usable multimodal dataset with source/licence records and leakage-resistant geographic/route splits.
+- Establish a reproducible baseline for detection/segmentation and uncertainty; report per-class errors, calibration, false alarms, missed hazards and conditions where the system must abstain.
+- Keep AI output advisory. No steering, throttle or braking actuation; no claim of crash prevention, autonomous driving or validated wading performance.
+- Treat Full HEV, RWD-first/AWD, 700 mm wading, payload/GVWR and climate envelope as proposed engineering targets until vehicle-level requirements, supplier feasibility and controlled tests are documented.
+
+**Next deliverable:** hazard dataset specification, baseline evaluation protocol, uncertainty/abstention policy and traceable requirements matrix. No production vehicle or physical validation is claimed.
