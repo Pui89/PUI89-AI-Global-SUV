@@ -37,7 +37,7 @@ The customer experience is a core design requirement—not a marketing claim. Th
 
 **Evidence caption:** distinguish manufacturer reference, PUI89 concept render, simulation and verified test evidence. Do not imply crash-test ratings, ADAS performance, road legality, range or production readiness without authoritative evidence.
 
-**Image source & licence:** prefer [Wikimedia Commons](https://commons.wikimedia.org/) and [Pexels](https://www.pexels.com/). Record source page, creator, asset URL, exact licence, attribution, access date and modifications. Check trademark, publicity, commercial-use and derivative-work restrictions before publishing.
+**Image source & licence:** Image platforms are discovery sources only; neither is blanket-approved. Use an asset only after verifying its exact commercial-use, derivative-work and redistribution rights. Record source page, creator, asset URL, exact licence, attribution, access date and modifications. Check trademark, publicity, commercial-use and derivative-work restrictions before publishing.
 
 ## Product direction
 
