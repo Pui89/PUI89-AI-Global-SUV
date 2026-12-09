@@ -512,3 +512,10 @@ The envelope balances cabin/cargo space, all-weather usability, serviceability a
 ## Full HEV powertrain engineering specification
 
 See [PUI89 Full HEV Powertrain Engineering Specification v1.0](docs/PUI89_FULL_HEV_POWERTRAIN_ENGINEERING_SPECIFICATION_V1.0.md). The existing 2.0 L petrol Full HEV RWD concept remains the preferred evaluation baseline; 2.5 L petrol Full HEV is added as a comparative candidate. No engine or hybrid component is selected. All output, efficiency, mass and durability values remain open pending engineering evidence.
+
+
+## Integrated All-Terrain Full HEV & Transformable Living Cabin direction
+
+The founder-approved product direction combines **all-terrain capability**, a **petrol Full HEV** (2.0 L RWD evaluation baseline; 2.5 L comparison candidate; RWD/e-AWD trade study), and a **two-level transformable living cabin for parked use only**. The Honda CR-V is a usability and market benchmark only; PUI89 will create its own design and IP.
+
+See [All-Terrain Full HEV & Transformable Living Cabin Concept v1.0](docs/PUI89_ALL_TERRAIN_FULL_HEV_TRANSFORMABLE_LIVING_CABIN_CONCEPT_V1.0.md) and [Transformable Living Cabin research proposal v0.1](docs/PUI89_TRANSFORMABLE_LIVING_CABIN_RESEARCH_V0.1.md). These are research specifications, not verified vehicle capabilities. No prototype, structural test, wading validation, vehicle integration or certification is claimed.
