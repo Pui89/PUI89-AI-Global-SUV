@@ -117,3 +117,8 @@ Use four distinct labels: **Proposed**, **Specified**, **Tested**, and **Verifie
 ## Mandatory manufacturing handoff control
 
 This brief must be used together with the [PUI89 Global Manufacturing Handoff System v1.0](PUI89_GLOBAL_MANUFACTURING_HANDOFF_SYSTEM_V1.0.md). That system defines the mandatory part/BOM fields, material and process definitions, interface controls, work instructions, inspection and acceptance records, stop-work/TQ/NCR rules, substitution approval, traceability, factory qualification and release authority. If a required value or acceptance criterion is missing, mark it **TBD / NOT RELEASED**; do not guess or procure/build against an assumption.
+
+
+## 13. Full HEV powertrain engineering specification
+
+The controlled powertrain study is defined in [PUI89 Full HEV Powertrain Engineering Specification v1.0](PUI89_FULL_HEV_POWERTRAIN_ENGINEERING_SPECIFICATION_V1.0.md). The 2.0 L petrol Full HEV RWD remains the existing preferred evaluation baseline; 2.5 L petrol Full HEV is an added comparison candidate. Engine, motor, transmission, battery and suppliers remain unselected. System output, fuel economy, curb mass, axle loads and durability are open pending engineering analysis and verification.
