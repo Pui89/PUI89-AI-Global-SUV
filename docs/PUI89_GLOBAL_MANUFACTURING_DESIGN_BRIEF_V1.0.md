@@ -122,3 +122,8 @@ This brief must be used together with the [PUI89 Global Manufacturing Handoff Sy
 ## 13. Full HEV powertrain engineering specification
 
 The controlled powertrain study is defined in [PUI89 Full HEV Powertrain Engineering Specification v1.0](PUI89_FULL_HEV_POWERTRAIN_ENGINEERING_SPECIFICATION_V1.0.md). The 2.0 L petrol Full HEV RWD remains the existing preferred evaluation baseline; 2.5 L petrol Full HEV is an added comparison candidate. Engine, motor, transmission, battery and suppliers remain unselected. System output, fuel economy, curb mass, axle loads and durability are open pending engineering analysis and verification.
+
+
+## 14. Integrated All-Terrain Full HEV & Transformable Living Cabin concept
+
+The product direction combines all-terrain requirements, petrol Full HEV and a two-level transformable living cabin for stationary use. The 2.0 L petrol Full HEV RWD remains the evaluation baseline and 2.5 L is a comparison candidate; RWD/e-AWD, traction, chassis, underbody protection, terrain envelope, water exposure and roof/sleeping architecture remain open engineering studies. The upper sleeping module must be parked-only and interlocked against deployment while moving. Structural integrity, rollover, emergency egress, HVAC energy, mass/CG and destination-market regulations require qualified analysis and verification. Honda CR-V is a usability benchmark only; no protected design or technology is to be copied. See [All-Terrain Full HEV & Transformable Living Cabin Concept v1.0](PUI89_ALL_TERRAIN_FULL_HEV_TRANSFORMABLE_LIVING_CABIN_CONCEPT_V1.0.md). All capability claims remain NOT YET VERIFIED.
