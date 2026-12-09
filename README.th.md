@@ -343,3 +343,8 @@ Console สำหรับผู้ขับขี่ที่เสนอจะ
 ทิศทางผลิตภัณฑ์ที่ผู้ก่อตั้งอนุมัติประกอบด้วย **รถ SUV สำหรับเส้นทางสมบุกสมบัน (All-Terrain)**, **ระบบเบนซิน Full HEV** (2.0L RWD เป็นฐานเปรียบเทียบ 2.5L เป็นตัวเลือกศึกษา และศึกษาทางเลือก RWD/e-AWD) และ **ห้องโดยสารปรับเป็นพื้นที่พัก/นอนได้สองระดับเมื่อจอดเท่านั้น** โดย Honda CR-V เป็น Benchmark ด้านการใช้งานและประสบการณ์ SUV ไม่ใช่แบบสำหรับคัดลอก PUI89 จะพัฒนาเอกลักษณ์และทรัพย์สินทางปัญญาของตนเอง
 
 อ่าน [ข้อกำหนดแนวคิด All-Terrain Full HEV & Transformable Living Cabin v1.0](docs/PUI89_ALL_TERRAIN_FULL_HEV_TRANSFORMABLE_LIVING_CABIN_CONCEPT_V1.0.md) และ [ข้อเสนอวิจัย Transformable Living Cabin v0.1](docs/PUI89_TRANSFORMABLE_LIVING_CABIN_RESEARCH_V0.1.md) เอกสารเหล่านี้เป็นข้อกำหนดเพื่อการศึกษา ยังไม่ใช่สมรรถนะรถที่ผ่านการยืนยัน และยังไม่มีการสร้างต้นแบบ ทดสอบโครงสร้าง ทดสอบลุยน้ำ บูรณาการกับรถ หรือรับรองตามกฎหมาย
+
+
+### ภารกิจ Global All-Weather & Extreme Terrain
+
+เพิ่มข้อกำหนดการศึกษาให้ครอบคลุมเนปาล/เทือกเขาหิมาลัยและพื้นที่สูง ถนนหินและทางขรุขระ ทะเลทราย/ทรายละเอียด หิมะ/น้ำแข็ง ฝนมรสุม โคลน ดินอ่อน ความร้อนจัด ฝุ่น และไอเกลือชายฝั่ง โดยแยก Mission Profile และเกณฑ์ทดสอบของแต่ละสภาพแวดล้อม ไม่กล่าวอ้างว่ารถผ่านทุกสภาพแล้ว รายละเอียดอยู่ใน [All-Terrain Full HEV & Transformable Living Cabin Concept v1.0](docs/PUI89_ALL_TERRAIN_FULL_HEV_TRANSFORMABLE_LIVING_CABIN_CONCEPT_V1.0.md) สถานะ: DOCUMENTED / NOT YET VERIFIED
