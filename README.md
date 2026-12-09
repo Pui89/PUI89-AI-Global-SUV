@@ -510,3 +510,8 @@ Prioritise a bounded, advisory-only AI research demonstrator before adding vehic
 The envelope balances cabin/cargo space, all-weather usability, serviceability and global-market packaging. Turning circle, approach/departure/breakover angles, axle loads, cargo volume and final dimensions remain subject to CAD, crash, durability and regulatory studies.
 
 See [Transformable Living Cabin & Long-Distance Intelligence research proposal](docs/PUI89_TRANSFORMABLE_LIVING_CABIN_RESEARCH_V0.1.md). This is a feasibility study only; the five-seat petrol-primary Full HEV direction remains unchanged.
+
+
+## Global Regulatory, Standards & Validation Plan
+
+Use the [PUI89 Global Regulatory, Standards & Validation Plan v1.0](docs/PUI89_GLOBAL_REGULATORY_STANDARDS_AND_VALIDATION_PLAN_V1.0.md) as the controlled planning baseline for market-specific homologation, occupant/crash safety, braking, steering, lighting, Full HEV/high-voltage safety, EMC, cybersecurity/software updates, functional safety, environmental durability, all-terrain validation, manufacturing quality and release gates. References are candidate workstreams only; applicability must be confirmed for each vehicle classification, variant and destination market. This plan is not a certification or evidence of tests passed. Current status: DOCUMENTED / SPECIFIED; prototype testing, homologation and production release are NOT YET VERIFIED.
