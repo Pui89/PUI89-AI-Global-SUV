@@ -508,3 +508,5 @@ Prioritise a bounded, advisory-only AI research demonstrator before adding vehic
 - **Flood objective:** 700 mm wading remains a research target only and requires a dedicated engineering and validation programme; it is not a safe or certified rating.
 
 The envelope balances cabin/cargo space, all-weather usability, serviceability and global-market packaging. Turning circle, approach/departure/breakover angles, axle loads, cargo volume and final dimensions remain subject to CAD, crash, durability and regulatory studies.
+
+See [Transformable Living Cabin & Long-Distance Intelligence research proposal](docs/PUI89_TRANSFORMABLE_LIVING_CABIN_RESEARCH_V0.1.md). This is a feasibility study only; the five-seat petrol-primary Full HEV direction remains unchanged.
