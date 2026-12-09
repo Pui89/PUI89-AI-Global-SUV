@@ -508,3 +508,7 @@ Prioritise a bounded, advisory-only AI research demonstrator before adding vehic
 - **Flood objective:** 700 mm wading remains a research target only and requires a dedicated engineering and validation programme; it is not a safe or certified rating.
 
 The envelope balances cabin/cargo space, all-weather usability, serviceability and global-market packaging. Turning circle, approach/departure/breakover angles, axle loads, cargo volume and final dimensions remain subject to CAD, crash, durability and regulatory studies.
+
+## Full HEV powertrain engineering specification
+
+See [PUI89 Full HEV Powertrain Engineering Specification v1.0](docs/PUI89_FULL_HEV_POWERTRAIN_ENGINEERING_SPECIFICATION_V1.0.md). The existing 2.0 L petrol Full HEV RWD concept remains the preferred evaluation baseline; 2.5 L petrol Full HEV is added as a comparative candidate. No engine or hybrid component is selected. All output, efficiency, mass and durability values remain open pending engineering evidence.
