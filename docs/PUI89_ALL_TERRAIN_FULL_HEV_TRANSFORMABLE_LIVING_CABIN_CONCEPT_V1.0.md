@@ -148,3 +148,55 @@ Terrain severity and test cycles; tyre and wheel package; suspension architectur
 **DOCUMENTED:** integrated product direction, candidate architecture, AI authority boundaries, safety principles, benchmark policy and engineering gates.
 
 **NOT YET VERIFIED:** terrain capability, traction performance, wading, structural integrity, rollover/crash performance, HEV selection, efficiency, range, roof loads, sleeping capacity, HVAC endurance, vehicle integration, physical tests, supplier provenance and regulatory compliance.
+
+
+## 10. Global all-weather and terrain mission matrix
+
+The intended product is a global all-terrain SUV concept, not a promise that the vehicle can safely cross every route or climate. Define separate operating envelopes and test cases for each environment below.
+
+| Environment / mission | Key engineering requirements | Required verification |
+|---|---|---|
+| Nepal / Himalayan foothills and mountain roads | Sustained high-altitude engine/HEV performance; cooling and derating; steep-grade launch/climb/descent; braking fade; low-traction surfaces; narrow-road manoeuvrability; altitude effects on occupants and HVAC | Altitude/thermal-chamber or controlled high-altitude powertrain tests; loaded gradeability; descent/brake endurance; cooling and restart tests |
+| Rocky tracks / stone roads | Tyre cut/puncture resistance; wheel/tyre protection; suspension travel; underbody protection; battery/fuel/HV cable shielding; recovery points; controlled low-speed traction | Articulation, impact, abrasion, tyre-damage and underbody inspections; recovery-load tests; durability cycles |
+| Desert / sand / dunes | High ambient heat; dust filtration and sealing; radiator/intercooler/condenser sand protection; cooling at low speed; soft-sand flotation; tyre pressure operating procedure; high-voltage battery thermal management | Hot-soak, dust-ingress, sand mobility, thermal derating, filter loading and post-test inspection |
+| Snow / ice / freezing rain | Cold-start and cold-soak; battery power limits; winter tyres; traction/stability calibration; defrost/demist; door/seal/washer function; corrosion protection | Cold-chamber start, braking and handling on controlled low-friction surfaces; visibility/defrost tests |
+| Heavy rain / wet roads / monsoon | Aquaplaning resistance; drainage; visibility; wiper/washer performance; connector sealing; corrosion; conservative water-hazard detection | Wet braking, visibility, spray, water-ingress and corrosion tests; sensor degradation/abstention tests |
+| Mud / wet grass / soft soil | Tyre tread and flotation; ground clearance; traction control; thermal load at low speed; recovery strategy | Repeatable mud/soft-soil mobility, thermal, recovery and post-cleaning inspections |
+| Tropical heat / coastal salt | HVAC capacity; battery/electronics thermal control; UV ageing; salt corrosion; humidity and condensation management | Heat soak, humidity, thermal cycling, salt-corrosion and HVAC endurance tests |
+| Rough rural roads / corrugations | Body/chassis fatigue; suspension durability; interior rattle; connector/harness retention; serviceability | Proving-ground durability, vibration, fatigue, fastener-retention and inspection programme |
+
+### 10.1 High-altitude Nepal and Himalayan operating conditions
+
+High altitude reduces oxygen availability and can reduce naturally aspirated engine output; turbocharging may mitigate some altitude-related loss but introduces thermal, durability, emissions and complexity trade-offs. The HEV system must be evaluated for sustained climbs, repeated hairpins, low-speed crawling, regenerative descent, battery state-of-charge limits and cooling at altitude. Do not promise a specific altitude ceiling or gradeability until tested at representative vehicle mass, payload, ambient temperature and altitude.
+
+Mountain safety requirements include predictable low-speed control, brake-temperature monitoring, fade resistance, stable downhill speed management, tyre suitability, visibility, safe recovery and route advice that considers road width, gradient, weather, landslide/rockfall exposure and route closure. AI route advice is advisory only and must abstain when evidence is insufficient.
+
+### 10.2 Desert and sand requirements
+
+Evaluate dust filtration and service intervals, radiator/condenser clogging, engine/inverter/battery cooling, cabin filtration, UV exposure, tyre pressure procedures, soft-sand traction and recovery. Do not recommend tyre deflation pressures without tyre/wheel load data and a validated operating procedure. No claim of dune-climbing capability is established.
+
+### 10.3 All-weather vehicle and cabin systems
+
+The design study must include sealing and drainage, corrosion-resistant materials/processes, thermal management, demisting/defrosting, wipers/washers, lighting visibility, door and tailgate operation, sensor cleaning/health monitoring, cabin HVAC and battery thermal protection. A component IP rating does not by itself prove whole-vehicle immersion, salt, mud, dust or high-pressure wash capability.
+
+## 11. Global mission profiles and acceptance criteria
+
+Create named, measurable profiles before design freeze:
+- **GMP-01 Urban/Highway:** comfort, efficiency, braking, noise/vibration and everyday usability.
+- **GMP-02 Mountain/High Altitude:** altitude, grade, descent, brake thermal capacity, cooling and recovery.
+- **GMP-03 Rocky/Rough Track:** underbody, suspension articulation, tyre protection, durability and recovery.
+- **GMP-04 Desert/Sand:** heat, dust, soft-sand mobility, filtration and thermal derating.
+- **GMP-05 Snow/Ice:** cold start, low-friction handling, braking, visibility and thermal limits.
+- **GMP-06 Monsoon/Mud:** wet braking, visibility, corrosion, soft-soil mobility and water-hazard abstention.
+- **GMP-07 Long-Distance Living-Cabin Travel:** occupant comfort, luggage, rest configuration, parked-only deployment interlocks, ventilation and auxiliary-energy budget.
+
+For every profile, define vehicle mass and payload, tyre specification, speed, ambient conditions, route/surface severity, driver procedure, instrumentation, pass/fail thresholds, failure handling and retest rules. Do not combine all extremes into a single unsupported “all conditions” claim.
+
+## 12. Global all-terrain safety boundaries
+
+- The SUV must not be described as capable of every terrain or weather condition; operational limits and route closures always apply.
+- AI may classify terrain and advise route risk but cannot guarantee route passability or operate vehicle controls.
+- Unknown water depth/current/roadbed: **UNKNOWN — DO NOT ENTER**.
+- Unknown avalanche, landslide, rockfall, flash-flood, wildfire or storm exposure: advise stopping/avoiding the route and seek authoritative local information.
+- Driver remains responsible and retains all vehicle-control authority.
+- A successful test in one environment does not establish capability in another environment or at a different payload, tyre, speed or temperature.
