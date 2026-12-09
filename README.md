@@ -515,3 +515,8 @@ See [Transformable Living Cabin & Long-Distance Intelligence research proposal](
 ## Global Regulatory, Standards & Validation Plan
 
 Use the [PUI89 Global Regulatory, Standards & Validation Plan v1.0](docs/PUI89_GLOBAL_REGULATORY_STANDARDS_AND_VALIDATION_PLAN_V1.0.md) as the controlled planning baseline for market-specific homologation, occupant/crash safety, braking, steering, lighting, Full HEV/high-voltage safety, EMC, cybersecurity/software updates, functional safety, environmental durability, all-terrain validation, manufacturing quality and release gates. References are candidate workstreams only; applicability must be confirmed for each vehicle classification, variant and destination market. This plan is not a certification or evidence of tests passed. Current status: DOCUMENTED / SPECIFIED; prototype testing, homologation and production release are NOT YET VERIFIED.
+
+
+## Requirements Traceability & DVP&R
+
+The [PUI89 SUV Requirements Traceability & DVP&R v1.0](docs/PUI89_SUV_REQUIREMENTS_TRACEABILITY_DVPR_V1.0.md) maps vehicle requirements to verification methods, evidence and release gates. Numeric acceptance criteria remain TBD until classification, markets and engineering architecture are confirmed. This is a planning baseline; no prototype test, homologation or certification is claimed.
