@@ -13,7 +13,12 @@ Medium-size five-door SUV design study with tall passenger cabin and rear cargo 
 
 ## 2. Product envelope and dimensions
 
-Vehicle class and five-door body direction are defined. Overall dimensions, wheelbase, track, seating, curb mass, GVWR/GAWR, payload, cargo volume, ground clearance, approach/departure angles, turning circle, towing and powertrain remain TBD. No numerical vehicle specification is approved.
+**Preliminary medium-size global SUV envelope:** overall length 4,800–4,950 mm × body width 1,900–1,980 mm (mirrors excluded) × overall height 1,750–1,850 mm. **Wheelbase study:** 2,850–2,950 mm. **Ground-clearance study:** 220–250 mm at the defined reference condition. Five seats remain the product direction. Existing 2,700 kg GVWR and 500 kg payload values remain preliminary targets only and must be reconciled through mass, axle, tyre, braking, occupant and crash engineering.
+
+**Water/flood objective:** retain 700 mm wading as a research target only; it requires a separate water-ingress, electrical isolation, intake, cooling, buoyancy, stability, braking and post-immersion recovery programme. It is not a certified or approved wading depth. Approach/departure angles, breakover, track width, turning circle, cargo volume, towing and roof load remain TBD.
+
+**Sizing rationale:** balance five-seat cabin space, luggage volume, urban manoeuvrability, all-weather road use, serviceability and underbody protection. Market-specific homologation, parking/garage constraints, pedestrian protection and repairability must be considered before freezing dimensions.
+
 
 All released drawings shall use SI units (mm, kg, N, N·m, °C) and identify datums, tolerances, revision, material, finish, drawing scale and inspection method. Dimension values must be derived from approved requirements, CAD, human-factors data, structural analysis and verification—not copied from concept images.
 

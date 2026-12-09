@@ -498,3 +498,13 @@ Prioritise a bounded, advisory-only AI research demonstrator before adding vehic
 ## Wave 37 — First-party real-media capture
 
 - [P09/P10 first-party capture plan](docs/PUI89_WAVE37_FIRST_PARTY_CAPTURE_P09_10.md)
+
+
+## Preliminary global product dimensions — design targets only
+
+- **Vehicle envelope:** 4,800–4,950 L × 1,900–1,980 W × 1,750–1,850 H mm (body width excludes mirrors).
+- **Wheelbase study:** 2,850–2,950 mm; **ground-clearance study:** 220–250 mm at a defined reference condition.
+- **Configuration:** five-seat medium-size SUV; 2,700 kg GVWR and 500 kg payload remain preliminary targets, not certified ratings.
+- **Flood objective:** 700 mm wading remains a research target only and requires a dedicated engineering and validation programme; it is not a safe or certified rating.
+
+The envelope balances cabin/cargo space, all-weather usability, serviceability and global-market packaging. Turning circle, approach/departure/breakover angles, axle loads, cargo volume and final dimensions remain subject to CAD, crash, durability and regulatory studies.
