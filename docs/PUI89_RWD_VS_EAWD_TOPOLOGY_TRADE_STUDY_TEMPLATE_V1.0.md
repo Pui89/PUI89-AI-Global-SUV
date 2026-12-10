@@ -14,9 +14,10 @@ Implement the Founder-directed AWD-first product target by evaluating e-AWD as t
 The current product research direction remains:
 - Five-seat medium-size SUV.
 - Petrol Full HEV; not PHEV and not BEV.
-- 2.0 L petrol Full HEV RWD is the preferred evaluation baseline.
-- 2.5 L petrol Full HEV remains a comparative engine candidate, not a selected engine.
-- RWD is the baseline; e-AWD is an option requiring a separate evidence-based decision.
+- 2.0 L petrol Full HEV remains the engine evaluation baseline; 2.5 L is a comparative candidate.
+- AWD is the product target.
+- e-AWD is the preferred topology candidate for feasibility study; RWD remains a comparison/fallback, not the product target.
+- Mechanically coupled AWD may be studied only if a compatible Full HEV architecture and evidence justify it.
 - AI remains advisory/read-only and must not command steering, braking, throttle or propulsion.
 
 This study does not assume that e-AWD is automatically safer, more capable, more efficient or better suited to all-terrain use.
@@ -27,22 +28,22 @@ This study does not assume that e-AWD is automatically safer, more capable, more
 A petrol Full HEV architecture with rear propulsion and a separately driven front electric axle, if a technically compatible and commercially supportable system can be demonstrated. The exact engine orientation, hybrid transmission, motor locations, reduction gearing, front e-axle and rear differential remain open.
 
 Study:
-- Rear-axle torque path and available traction under defined load cases.
-- Rear axle, tyre and suspension load capacity.
-- Hybrid system packaging, cooling, service access and crash protection.
+- Complete front and rear torque paths and their operating envelopes.
+- Front/rear axle, tyre and suspension load capacity.
+- Hybrid and e-axle packaging, cooling, service access and crash protection.
 - Low-friction launch, gradeability, cornering and recovery scenarios.
 - Stability and traction-control requirements using independently engineered vehicle controls.
+- e-AWD availability at low state of charge, high/low battery temperature and sustained load.
 
 ### B — RWD Full HEV (comparison / fallback)
 A rear-driven petrol Full HEV without a front driven axle. Keep this candidate to quantify the mass, efficiency, cost, durability and serviceability trade-offs; it does not meet the AWD-first product target unless a separate AWD variant is later approved.
 
 Study:
-- Front e-motor, inverter, reduction gear, differential and half-shafts.
-- Front axle mass, unsprung mass, steering geometry and suspension packaging.
-- HV cabling, isolation, crash disconnect, cooling and thermal protection.
-- Front/rear torque coordination, wheel-speed sensing and fault containment.
-- Energy demand, battery power limits and sustained traction availability.
-- Service isolation, diagnostics and safe degraded modes.
+- Rear-axle torque path and available traction under defined load cases.
+- Rear axle, tyre and suspension load capacity.
+- Hybrid system packaging, cooling, service access and crash protection.
+- Low-friction launch, gradeability, cornering and recovery scenarios.
+- Stability and traction-control requirements using independently engineered vehicle controls.
 
 ### C — Mechanically coupled AWD Full HEV (conditional alternative)
 Study a mechanically coupled AWD layout only if a compatible petrol Full HEV architecture can be identified and independently assessed. Evaluate transfer gearing, prop shafts, differentials, packaging, mass, efficiency, durability and serviceability. Do not assume a FWD donor hybrid system can be converted to RWD or AWD without a complete engineering assessment.
