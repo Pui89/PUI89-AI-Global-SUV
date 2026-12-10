@@ -520,3 +520,7 @@ Use the [PUI89 Global Regulatory, Standards & Validation Plan v1.0](docs/PUI89_G
 ## Requirements Traceability & DVP&R
 
 The [PUI89 SUV Requirements Traceability & DVP&R v1.0](docs/PUI89_SUV_REQUIREMENTS_TRACEABILITY_DVPR_V1.0.md) maps vehicle requirements to verification methods, evidence and release gates. Numeric acceptance criteria remain TBD until classification, markets and engineering architecture are confirmed. This is a planning baseline; no prototype test, homologation or certification is claimed.
+
+## Competitor & Architecture Benchmarks
+
+- [Nissan Terrano Body-on-Frame Benchmark — PUI89 AI Global SUV](docs/PUI89_NISSAN_TERRANO_BODY_ON_FRAME_BENCHMARK_2026-12-10.md) — reported specifications are treated as unverified until checked against the primary MIIT/manufacturer record. The document compares Body-on-Frame vs Unibody and HEV vs PHEV while preserving PUI89's Full HEV, RWD-first/AWD-under-study direction and zero-China-dependence rule. Benchmark only; no platform or production decision changed.
