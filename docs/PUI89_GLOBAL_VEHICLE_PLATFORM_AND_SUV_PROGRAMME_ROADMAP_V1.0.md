@@ -134,7 +134,7 @@ Full HEV means the vehicle can propel itself using electric motor power under de
 | AI | Advisory and driver-support functions | Data rights, model evaluation, HMI, fault response and independent safety review |
 | Driving authority | Human driver retains control | No AI steering, throttle, braking or propulsion authority |
 
-**Document reconciliation action:** the current main-branch Master Engineering Specification v2 states a four-occupant target, while the newer Full HEV/concept work describes a five-seat product. The five-seat direction is used as the programme target in this document, but the conflict must be resolved through a reviewed change to the controlled master specification before design freeze. Do not silently treat the legacy four-occupant value as corrected.
+**Document reconciliation status:** the main-branch Master Engineering Specification v2 currently states four occupants, while the existing SUV Requirements Traceability & DVP&R already states five seats. This implementation branch proposes updating the master specification to five occupants and explicitly retaining package, restraint, airbag and occupant-protection validation as open requirements. The proposed correction is not effective on main until this Draft PR is reviewed and merged. Do not claim five-seat capability before validation.
 
 ### 4.4 All-terrain and water safety
 
@@ -286,6 +286,7 @@ Immediate next actions:
 - [Master Engineering Specification v2](MASTER_ENGINEERING_SPEC_V2.md)
 - [Full HEV Powertrain Engineering Specification v1.0](PUI89_FULL_HEV_POWERTRAIN_ENGINEERING_SPECIFICATION_V1.0.md) — proposed in the open powertrain PR; confirm path after review/merge.
 - [SUV Requirements Traceability and DVPR v1.0](PUI89_SUV_REQUIREMENTS_TRACEABILITY_DVPR_V1.0.md)
+- [Global Vehicle Platform Architecture Trade Study Template v1.0](PUI89_GLOBAL_VEHICLE_PLATFORM_ARCHITECTURE_TRADE_STUDY_TEMPLATE_V1.0.md) — blank template; no weights approved and no architecture scored or selected.
 - [SUV Automotive AI Compute and Sensor Architecture v1.0](SUV_AUTOMOTIVE_AI_COMPUTE_AND_SENSOR_ARCHITECTURE_V1.0.md)
 - [Shared AI Core Integration v0.1](SHARED_AI_CORE_INTEGRATION_V0.1.md)
 - [Safety Case](SAFETY_CASE.md)
