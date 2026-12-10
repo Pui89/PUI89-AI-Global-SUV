@@ -1,6 +1,6 @@
-# PUI89 AI Global SUV — RWD vs e-AWD Topology Trade Study Template v1.0
+# PUI89 AI Global SUV — AWD-First Driveline Topology Trade Study Template v1.1
 
-**Status:** DOCUMENTED TEMPLATE / NOT SCORED / NO DRIVELINE SELECTED  
+**Status:** AWD-FIRST PRODUCT DIRECTION DOCUMENTED / NOT SCORED / NO HARDWARE OR TOPOLOGY SELECTED  
 **Revision date:** 2026-12-10  
 **Programme:** PUI89 Global Vehicle Platform + PUI89 AI Global SUV  
 **Approval:** Founder approval is required before candidate scoring, architecture selection, supplier nomination or physical integration.
@@ -9,22 +9,34 @@
 
 ## 1. Decision to be made
 
-Determine whether the first PUI89 AI Global SUV should retain a rear-wheel-drive (RWD) Full HEV architecture or add an electrically driven front axle to create on-demand electric all-wheel drive (e-AWD).
+Implement the Founder-directed AWD-first product target by evaluating e-AWD as the preferred architecture candidate, while retaining RWD as a comparison/fallback and mechanically coupled AWD as an alternative only if justified. The purpose is to determine the safest, most feasible and serviceable AWD topology for the petrol Full HEV SUV—not to assume a component or system is already selected.
 
 The current product research direction remains:
 - Five-seat medium-size SUV.
 - Petrol Full HEV; not PHEV and not BEV.
-- 2.0 L petrol Full HEV RWD is the preferred evaluation baseline.
-- 2.5 L petrol Full HEV remains a comparative engine candidate, not a selected engine.
-- RWD is the baseline; e-AWD is an option requiring a separate evidence-based decision.
+- 2.0 L petrol Full HEV remains the engine evaluation baseline; 2.5 L is a comparative candidate.
+- AWD is the product target.
+- e-AWD is the preferred topology candidate for feasibility study; RWD remains a comparison/fallback, not the product target.
+- Mechanically coupled AWD may be studied only if a compatible Full HEV architecture and evidence justify it.
 - AI remains advisory/read-only and must not command steering, braking, throttle or propulsion.
 
 This study does not assume that e-AWD is automatically safer, more capable, more efficient or better suited to all-terrain use.
 
 ## 2. Candidate configurations
 
-### A — RWD Full HEV baseline
-A Full HEV architecture delivering propulsion through the rear axle. The exact engine orientation, hybrid transmission, motor location, reduction gearing and rear differential remain open.
+### A — e-AWD Full HEV (preferred candidate to investigate)
+A petrol Full HEV architecture with rear propulsion and a separately driven front electric axle, if a technically compatible and commercially supportable system can be demonstrated. The exact engine orientation, hybrid transmission, motor locations, reduction gearing, front e-axle and rear differential remain open.
+
+Study:
+- Complete front and rear torque paths and their operating envelopes.
+- Front/rear axle, tyre and suspension load capacity.
+- Hybrid and e-axle packaging, cooling, service access and crash protection.
+- Low-friction launch, gradeability, cornering and recovery scenarios.
+- Stability and traction-control requirements using independently engineered vehicle controls.
+- e-AWD availability at low state of charge, high/low battery temperature and sustained load.
+
+### B — RWD Full HEV (comparison / fallback)
+A rear-driven petrol Full HEV without a front driven axle. Keep this candidate to quantify the mass, efficiency, cost, durability and serviceability trade-offs; it does not meet the AWD-first product target unless a separate AWD variant is later approved.
 
 Study:
 - Rear-axle torque path and available traction under defined load cases.
@@ -33,19 +45,8 @@ Study:
 - Low-friction launch, gradeability, cornering and recovery scenarios.
 - Stability and traction-control requirements using independently engineered vehicle controls.
 
-### B — RWD Full HEV + front electric e-axle
-A rear-driven Full HEV with a separately driven front electric axle for on-demand AWD, if a feasible system can be demonstrated.
-
-Study:
-- Front e-motor, inverter, reduction gear, differential and half-shafts.
-- Front axle mass, unsprung mass, steering geometry and suspension packaging.
-- HV cabling, isolation, crash disconnect, cooling and thermal protection.
-- Front/rear torque coordination, wheel-speed sensing and fault containment.
-- Energy demand, battery power limits and sustained traction availability.
-- Service isolation, diagnostics and safe degraded modes.
-
-### C — Other AWD topology (only with written justification)
-A mechanically or electrically coupled alternative may be added only if it is compatible with the selected Full HEV concept and has comparable evidence. Do not assume a FWD donor hybrid system can be converted to RWD or AWD without a complete engineering assessment.
+### C — Mechanically coupled AWD Full HEV (conditional alternative)
+Study a mechanically coupled AWD layout only if a compatible petrol Full HEV architecture can be identified and independently assessed. Evaluate transfer gearing, prop shafts, differentials, packaging, mass, efficiency, durability and serviceability. Do not assume a FWD donor hybrid system can be converted to RWD or AWD without a complete engineering assessment.
 
 ## 3. Non-negotiable pass/fail gates
 
@@ -157,7 +158,7 @@ Define detection, driver warning, torque limitation, safe transition, braking in
 
 ### Candidate scorecard — intentionally blank
 
-| Criterion | Weight | A: RWD Full HEV | B: RWD + front e-axle | C: Other AWD |
+| Criterion | Weight | A: e-AWD Full HEV | B: RWD Full HEV | C: Mechanical AWD Full HEV |
 |---|---:|---:|---:|---:|
 | Traction / controllability | 20 | TBD | TBD | TBD |
 | Safety / fault response | 20 | TBD | TBD | TBD |
@@ -188,7 +189,7 @@ Define detection, driver warning, torque limitation, safe transition, braking in
 
 ## 10. Current maturity and next actions
 
-- **DOCUMENTED:** candidate topology definitions, mandatory gates, proposed criteria and evidence plan.
-- **NOT SCORED / NOT SELECTED:** RWD, e-AWD and any alternative driveline.
+- **DOCUMENTED:** AWD-first product direction, candidate topology definitions, mandatory gates, proposed criteria and evidence plan.
+- **NOT SCORED / NOT SELECTED:** final AWD topology and all hardware.
 - **NOT PERFORMED:** CAD packaging, mass/axle-load calculation, energy simulation, thermal simulation, physical test or independent review.
-- **NEXT:** reconcile this template with the Full HEV Powertrain Engineering Specification v1.0 after its review; confirm common vehicle assumptions; obtain Founder approval of candidate set and weights; then commission qualified evidence-backed analysis.
+- **NEXT:** reconcile this template with the Full HEV Powertrain Engineering Specification v1.0 after its review; confirm common vehicle assumptions; obtain Founder approval of candidate set and weights; then commission qualified evidence-backed analysis. The AWD-first product target is recorded; final AWD topology and components remain unselected.
