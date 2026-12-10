@@ -11,6 +11,19 @@
 
 *Concept artwork only. It is not a production vehicle, selected platform or functioning prototype.*
 
+
+
+## PUI89 Signature Exterior Colour — Deep Emerald Blue
+
+The proposed signature exterior colour is **PUI89 Deep Emerald Blue**: a deep emerald green blended with dark blue, designed to read as emerald in direct daylight and as a rich blue-green in shade. The intended finish is a refined **metallic** with fine, subtle flake—not a flat green, bright turquoise or matte finish.
+
+- **Digital reference:** `#075B59` (illustrative screen reference only; not a production paint formula).
+- **Primary impression:** modern, elegant, distinctive and premium for both urban and long-distance use.
+- **Supporting trim direction:** Titanium Grey for selected wheels and exterior details; Electric Cyan only as a restrained technology accent.
+- **Colour governance:** proposed signature direction, pending Founder approval, physical paint samples, daylight/shade review, durability testing and final paint-formula development.
+
+The colour should be evaluated on the complete vehicle under sunlight, overcast light, shade and night lighting before any production specification is approved.
+
 ## PUI89 Design & Customer Promise
 
 > **Easy to Engineer. Easy to Use. Loved by Customers.**
@@ -53,7 +66,7 @@ These are learning benchmarks only. PUI89 will develop its own architecture, int
 
 ## Product identity and design specification
 
-PUI89 AI Global SUV is a distinct medium-size, five-door SUV programme—not a generic passenger vehicle. Its exterior direction is an upright SUV body with a tall passenger cabin, rear cargo compartment, practical ride-height study, pronounced wheel-arch cladding and the PUI89 Deep Navy / Electric Cyan / Titanium Silver design language.
+PUI89 AI Global SUV is a distinct medium-size, five-door SUV programme—not a generic passenger vehicle. Its exterior direction is an upright SUV body with a tall passenger cabin, rear cargo compartment, practical ride-height study, pronounced wheel-arch cladding and the PUI89 Deep Emerald Blue / Titanium Grey / Electric Cyan design language.
 
 ### Vehicle definition
 - **Vehicle class:** medium-size global-market SUV concept.
@@ -156,7 +169,7 @@ Read the full [Luxury, Serviceability & Global Parts Strategy v1.0](docs/PUI89_G
 
 ## Global-market product direction
 
-The intended product is a premium, practical medium-size five-door SUV design study with a tall cabin, useful rear cargo area and the PUI89 Deep Navy / Electric Cyan / Titanium Silver identity. This is an original PUI89 direction, not a claim of equivalence to any established automaker or production vehicle. HEV is the first powertrain architecture proposed for evaluation; no drivetrain or vehicle platform has been selected.
+The intended product is a premium, practical medium-size five-door SUV design study with a tall cabin, useful rear cargo area and the PUI89 Deep Emerald Blue / Titanium Grey / Electric Cyan identity. This is an original PUI89 direction, not a claim of equivalence to any established automaker or production vehicle. HEV is the first powertrain architecture proposed for evaluation; no drivetrain or vehicle platform has been selected.
 
 The AI scope is driver-first and advisory-only: road-scene context, road-user and obstacle awareness, weather/visibility and road-water context, conservative route-risk information, and read-only vehicle-health observations where an authorised interface exists. The driver retains steering, throttle, braking and propulsion authority. Unknown water depth, current or passability must be reported as **unknown — do not enter**.
 
