@@ -11,7 +11,8 @@
 | Product | PUI89 AI Global SUV |
 | Vehicle concept | Medium-size, five-door global-market SUV |
 | Seating | Five occupants (five-seat product target; package and occupant-safety validation required) |
-| Powertrain | Petrol Full HEV research priority; 2.0 L evaluation baseline and 2.5 L comparison candidate; no production selection |\n| Driveline direction | AWD-first product target; e-AWD is the preferred architecture candidate for feasibility study; no hardware or topology selected |
+| Powertrain | Petrol Full HEV research priority; 2.0 L evaluation baseline and 2.5 L comparison candidate; no production selection |
+| Driveline direction | AWD-first product target; e-AWD is the preferred architecture candidate for feasibility study; no hardware or topology selected |
 | Payload target | 450–520 kg, including occupants, cargo and carried equipment |
 | Environmental strategy | Flood-risk awareness and route avoidance; no wading capability claimed |
 | Market intent | Global, subject to regional engineering and type approval |
@@ -81,7 +82,18 @@ Requirements include:
 - Thermal propagation mitigation and post-crash electrical safety.
 - No AI control path into powertrain or braking actuators.
 
-### 3.5 AWD-first driveline requirements\n\n- Treat AWD as a core product target for the All-Terrain SUV; do not market capability until verified.\n- Evaluate petrol Full HEV with e-AWD as the preferred candidate: rear Full HEV propulsion plus a separately engineered front electric axle, subject to architecture feasibility.\n- Retain RWD as a reference/fallback for mass, efficiency, cost, durability and serviceability comparisons.\n- Evaluate mechanically coupled AWD only if the Full HEV topology, packaging, mass, efficiency, safety and lifecycle evidence justify it.\n- Define measurable traction, gradeability, split-friction, low-speed manoeuvring, sustained-duty and recovery requirements.\n- Validate front/rear axle loads, motor/inverter/battery power limits, thermal derating, HV isolation, crash protection, braking coordination and fault behaviour.\n- Safety-critical torque distribution and stability functions must be deterministic and independently safety-engineered; PUI89 AI remains advisory-only.\n- Do not assume e-AWD provides continuous four-wheel propulsion at every speed, state of charge or temperature; define operating envelope and degraded modes.\n\n### 3.6 Flood-resilient engineering
+### 3.5 AWD-first driveline requirements
+
+- Treat AWD as a core product target for the All-Terrain SUV; do not market capability until verified.
+- Evaluate petrol Full HEV with e-AWD as the preferred candidate: rear Full HEV propulsion plus a separately engineered front electric axle, subject to architecture feasibility.
+- Retain RWD as a reference/fallback for mass, efficiency, cost, durability and serviceability comparisons.
+- Evaluate mechanically coupled AWD only if the Full HEV topology, packaging, mass, efficiency, safety and lifecycle evidence justify it.
+- Define measurable traction, gradeability, split-friction, low-speed manoeuvring, sustained-duty and recovery requirements.
+- Validate front/rear axle loads, motor/inverter/battery power limits, thermal derating, HV isolation, crash protection, braking coordination and fault behaviour.
+- Safety-critical torque distribution and stability functions must be deterministic and independently safety-engineered; PUI89 AI remains advisory-only.
+- Do not assume e-AWD provides continuous four-wheel propulsion at every speed, state of charge or temperature; define operating envelope and degraded modes.
+
+### 3.6 Flood-resilient engineering
 
 Flood resilience means designing for rain, splash, humidity, corrosion, drainage, water ingress detection and protected electrical enclosures. It does not mean amphibious operation or a validated wading depth.
 
