@@ -524,3 +524,10 @@ The [PUI89 SUV Requirements Traceability & DVP&R v1.0](docs/PUI89_SUV_REQUIREMEN
 ## Competitor & Architecture Benchmarks
 
 - [Nissan Terrano Body-on-Frame Benchmark — PUI89 AI Global SUV](docs/PUI89_NISSAN_TERRANO_BODY_ON_FRAME_BENCHMARK_2026-12-10.md) — reported specifications are treated as unverified until checked against the primary MIIT/manufacturer record. The document compares Body-on-Frame vs Unibody and HEV vs PHEV while preserving PUI89's Full HEV, RWD-first/AWD-under-study direction and zero-China-dependence rule. Benchmark only; no platform or production decision changed.
+
+
+## Hardware & Technical Readiness
+
+PUI89's engineering handover baseline for hardware partners, manufacturers and technical reviewers is documented in the [PUI89 AI Global SUV Hardware & Technical Readiness file](docs/HARDWARE-TECHNICAL-READINESS.md). It covers product scope, Observation / WorldState / ActionProposal / FailureReport interfaces, architecture handover, mass/power/thermal/sensor TBDs, evidence labels, safety boundaries, fault injection, OFF-01–OFF-15, regulatory planning, IP controls and partner checklist.
+
+**Maturity notice:** this is a documentation and test-planning baseline. It does not claim a built or integrated hardware prototype, completed physical tests, validation, certification or production readiness. All untested items remain NOT YET VERIFIED.
