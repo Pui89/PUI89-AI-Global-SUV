@@ -1,7 +1,7 @@
 # PUI89 AI Global SUV — Master Engineering Specification v2.0
 
 **Status:** Proposed engineering baseline for software-first research and future qualified vehicle engineering.  
-**Last updated:** 2026-11-13  
+**Last updated:** 2026-12-10  
 **Validation status:** Requirements and architecture only; no vehicle performance, physical integration, road testing, or certification is established.
 
 ## 1. Product direction
@@ -10,7 +10,7 @@
 |---|---|
 | Product | PUI89 AI Global SUV |
 | Vehicle concept | Medium-size, five-door global-market SUV |
-| Seating | Four occupants |
+| Seating | Five occupants (five-seat product target; package and occupant-safety validation required) |
 | Powertrain | HEV-first research priority; full HEV to be evaluated first, no production selection |
 | Payload target | 450–520 kg, including occupants, cargo and carried equipment |
 | Environmental strategy | Flood-risk awareness and route avoidance; no wading capability claimed |
@@ -41,7 +41,7 @@ HEV-first is the research priority: evaluate full HEV first, while retaining pow
 
 ### 3.1 Occupants and usability
 
-- Four-seat packaging target with safe ingress/egress and clear occupant protection zones.
+- Five-seat packaging target with safe ingress/egress and clear occupant protection zones. The fifth seating position is a product requirement to be validated through package, restraint, airbag, access and occupant-protection engineering; it is not a verified seating capability.
 - Evaluate seat adjustability, visibility, reach, readability, climate comfort, noise and vibration.
 - Design cargo storage around restraint, visibility, occupant protection, emergency exits and airbag deployment zones.
 - Consider diverse body sizes, ages and accessibility needs without making unsupported safety or accessibility claims.
