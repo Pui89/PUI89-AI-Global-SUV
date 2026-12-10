@@ -528,3 +528,7 @@ The [PUI89 SUV Requirements Traceability & DVP&R v1.0](docs/PUI89_SUV_REQUIREMEN
 ## Product Concept Baseline v1.1
 
 See [PUI89 AI Global SUV — Preliminary Product Concept Baseline v1.1](docs/portfolio/PUI89_PRODUCT_CONCEPT_BASELINE_V1.1.md) for the preliminary design envelope, AI/control boundary and explicit maturity limitations. This is a concept/software-architecture baseline, not evidence of a built or field-validated physical product.
+
+## Requirements & Verification Matrix v1.0
+
+See [PUI89 AI Global SUV — Product Requirements & Engineering Verification Matrix](docs/engineering/PUI89_PRODUCT_REQUIREMENTS_AND_VERIFICATION_MATRIX_V1.0.md) for traceable requirements, acceptance criteria, verification methods and required evidence. This is a verification plan, not a report of tests executed.
