@@ -11,7 +11,8 @@
 | Product | PUI89 AI Global SUV |
 | Vehicle concept | Medium-size, five-door global-market SUV |
 | Seating | Five occupants (five-seat product target; package and occupant-safety validation required) |
-| Powertrain | HEV-first research priority; full HEV to be evaluated first, no production selection |
+| Powertrain | Petrol Full HEV research priority; 2.0 L evaluation baseline and 2.5 L comparison candidate; no production selection |
+| Driveline direction | AWD-first product target; e-AWD is the preferred architecture candidate for feasibility study; no hardware or topology selected |
 | Payload target | 450–520 kg, including occupants, cargo and carried equipment |
 | Environmental strategy | Flood-risk awareness and route avoidance; no wading capability claimed |
 | Market intent | Global, subject to regional engineering and type approval |
@@ -22,7 +23,7 @@
 
 The 450–520 kg payload is an unvalidated design target, not a demonstrated rating. It must be reconciled with curb mass, GVWR, front/rear axle ratings, tire load ratings, suspension, brakes, center of gravity, occupant assumptions, cargo restraint and applicable regulations. Occupants count toward payload. Accessories and installed equipment also consume payload.
 
-HEV-first is the research priority: evaluate full HEV first, while retaining powertrain-neutral AI compatibility for ICE, HEV, PHEV and BEV contexts. Final architecture selection remains subject to a documented vehicle- and market-specific trade study. Do not infer a chosen engine, motor, battery capacity, transmission, range, speed, fuel economy or charging capability.
+Petrol Full HEV is the product research priority. The Founder has directed an **AWD-first product target** for the All-Terrain SUV. Study e-AWD (a rear-driven Full HEV with a separately driven front electric axle, if feasible) as the preferred candidate; retain RWD as a comparison/fallback and assess mechanically coupled AWD only if justified. This is a product-direction decision, not selection of a motor, e-axle, transmission, battery, supplier or final topology. Compare 2.0 L Full HEV as the evaluation baseline with 2.5 L as a candidate. Final architecture selection requires a documented vehicle- and market-specific trade study. Do not infer a chosen engine, motor, battery capacity, transmission, range, speed, fuel economy or charging capability.
 
 ## 2. Product principles
 
@@ -81,7 +82,18 @@ Requirements include:
 - Thermal propagation mitigation and post-crash electrical safety.
 - No AI control path into powertrain or braking actuators.
 
-### 3.5 Flood-resilient engineering
+### 3.5 AWD-first driveline requirements
+
+- Treat AWD as a core product target for the All-Terrain SUV; do not market capability until verified.
+- Evaluate petrol Full HEV with e-AWD as the preferred candidate: rear Full HEV propulsion plus a separately engineered front electric axle, subject to architecture feasibility.
+- Retain RWD as a reference/fallback for mass, efficiency, cost, durability and serviceability comparisons.
+- Evaluate mechanically coupled AWD only if the Full HEV topology, packaging, mass, efficiency, safety and lifecycle evidence justify it.
+- Define measurable traction, gradeability, split-friction, low-speed manoeuvring, sustained-duty and recovery requirements.
+- Validate front/rear axle loads, motor/inverter/battery power limits, thermal derating, HV isolation, crash protection, braking coordination and fault behaviour.
+- Safety-critical torque distribution and stability functions must be deterministic and independently safety-engineered; PUI89 AI remains advisory-only.
+- Do not assume e-AWD provides continuous four-wheel propulsion at every speed, state of charge or temperature; define operating envelope and degraded modes.
+
+### 3.6 Flood-resilient engineering
 
 Flood resilience means designing for rain, splash, humidity, corrosion, drainage, water ingress detection and protected electrical enclosures. It does not mean amphibious operation or a validated wading depth.
 
@@ -93,7 +105,7 @@ Requirements:
 - Advise route avoidance when water covers the road or depth/current cannot be reliably established.
 - Validate any claimed water exposure limits through qualified physical tests.
 
-### 3.6 Global-market engineering
+### 3.7 Global-market engineering
 
 Create a market-by-market compliance matrix before design freeze. Consider occupant protection, lighting, braking, emissions, electrical safety, cybersecurity, software updates, privacy, accessibility, environmental conditions, serviceability and local type approval. Standards listed in research material are candidates for applicability review, not a claim of compliance.
 
@@ -166,7 +178,8 @@ No gate is presumed passed by this document. Physical vehicle validation require
 
 ## 8. Key unresolved decisions
 
-- HEV vs PHEV vs series hybrid.
+- Detailed Full HEV topology and engine candidate selection (2.0 L baseline vs 2.5 L comparison).
+- AWD topology: e-AWD vs mechanically coupled AWD, with RWD retained as comparator.
 - Unibody vs body-on-frame.
 - Curb-mass and GVWR budget.
 - Axle-load distribution and tire specifications.
