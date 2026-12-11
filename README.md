@@ -521,7 +521,7 @@ Use the [PUI89 Global Regulatory, Standards & Validation Plan v1.0](docs/PUI89_G
 
 The [PUI89 SUV Requirements Traceability & DVP&R v1.0](docs/PUI89_SUV_REQUIREMENTS_TRACEABILITY_DVPR_V1.0.md) maps vehicle requirements to verification methods, evidence and release gates. Numeric acceptance criteria remain TBD until classification, markets and engineering architecture are confirmed. This is a planning baseline; no prototype test, homologation or certification is claimed.
 
-## Competitor & Architecture Benchmarks
+## Competitor & Architecture Benchmarks\n\n- [CHANGAN Thailand — Sales, Localization & Manufacturing Benchmark (2026-12-12)](docs/PUI89_CHANGAN_THAILAND_SALES_LOCALIZATION_MANUFACTURING_BENCHMARK_2026-12-12.md) — reported sales, Thai manufacturing, capacity expansion and localization strategy; business-model observation only, with China-origin/China-controlled technology and supply-chain adoption explicitly excluded. Benchmark only; no PUI89 product or supplier decision changed.\n
 
 - [Nissan Terrano Body-on-Frame Benchmark — PUI89 AI Global SUV](docs/PUI89_NISSAN_TERRANO_BODY_ON_FRAME_BENCHMARK_2026-12-10.md) — reported specifications are treated as unverified until checked against the primary MIIT/manufacturer record. The document compares Body-on-Frame vs Unibody and HEV vs PHEV while preserving PUI89's Full HEV, RWD-first/AWD-under-study direction and zero-China-dependence rule. Benchmark only; no platform or production decision changed.
 
