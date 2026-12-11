@@ -524,3 +524,5 @@ The [PUI89 SUV Requirements Traceability & DVP&R v1.0](docs/PUI89_SUV_REQUIREMEN
 ## Competitor & Architecture Benchmarks
 
 - [Nissan Terrano Body-on-Frame Benchmark — PUI89 AI Global SUV](docs/PUI89_NISSAN_TERRANO_BODY_ON_FRAME_BENCHMARK_2026-12-10.md) — reported specifications are treated as unverified until checked against the primary MIIT/manufacturer record. The document compares Body-on-Frame vs Unibody and HEV vs PHEV while preserving PUI89's Full HEV, RWD-first/AWD-under-study direction and zero-China-dependence rule. Benchmark only; no platform or production decision changed.
+
+- [Global Automotive Brand Benchmark — 2026-12-11](docs/PUI89_GLOBAL_AUTOMOTIVE_BRAND_BENCHMARK_2026-12-11.md) — nine eligible non-China brands from the reported January–October 2026 global brand ranking; includes comparative research questions and mandatory media rights/origin/training gates. BYD excluded. Benchmark only; no vehicle or supplier decision changed.
