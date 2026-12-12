@@ -64,7 +64,7 @@ PUI89 AI Global SUV is a distinct medium-size, five-door SUV programme—not a g
 ### Powertrain and energy
 - **Current research direction:** 2.0L petrol **Full Hybrid (HEV) with rear-wheel drive (RWD)** as the preferred concept to evaluate. The 2.0L displacement is a preliminary research target, not a selected engine or fixed specification.
 - **Hybrid topology:** evaluate RWD-compatible full-hybrid layouts, including series-parallel options; select only after packaging, efficiency, durability, safety, serviceability and cost comparisons.
-- **Driveline:** RWD is the primary layout under study, with AWD capability included in the current research preference; implementation and performance remain unvalidated.
+- **Driveline:** Series 1 prioritises RWD Full HEV. A future E-AWD Full HEV is planned as a second variant on the shared platform, subject to packaging, safety, cost and validation gates. This is a product direction, not an engineered or validated architecture.
 - **Energy storage:** study a high-voltage hybrid traction battery for the electric drive and electric A/C compressor, plus a separate 12V auxiliary system for low-voltage electronics. Capacity, chemistry, voltage and supplier remain TBD.
 - **Climate control:** study a high-voltage electric variable-speed A/C compressor. The engine may stop while stationary when hybrid-system conditions allow; it may restart when energy or thermal demand requires. A/C energy is not free and ultimately comes from fuel, recovered energy or stored battery energy.
 - **Comparisons:** retain 2.5L HEV, FWD/e-AWD, petrol-only, PHEV and BEV as research benchmarks; they are not the current preferred layout.
@@ -85,6 +85,10 @@ PUI89 AI Global SUV is a distinct medium-size, five-door SUV programme—not a g
 - The driver always controls steering, throttle, braking and propulsion. No autonomous control or actuator command path is in scope.
 
 **Specification status:** the vehicle class, five-door body direction, design language and HEV-first evaluation order are design intentions. Physical dimensions, capacities, performance, installed hardware, production configuration and compliance remain open decisions or unvalidated.
+
+## Approved drivetrain product direction — 12 December 2026
+
+**Series 1: RWD Full HEV first. Future series: E-AWD Full HEV later, on one shared platform.** This Founder-approved direction supersedes earlier AWD-first drafts. Future E-AWD packaging and topology remain subject to engineering feasibility, safety, cost and validation; no front e-axle or other component is selected. See the [RWD-first / future E-AWD shared-platform decision v1.0](docs/PUI89_RWD_FIRST_FUTURE_EAWD_SHARED_PLATFORM_DECISION_V1.0.md).
 
 ## Master design and engineering document
 
