@@ -530,3 +530,14 @@ The [PUI89 SUV Requirements Traceability & DVP&R v1.0](docs/PUI89_SUV_REQUIREMEN
 - [Nissan Terrano Body-on-Frame Benchmark — PUI89 AI Global SUV](docs/PUI89_NISSAN_TERRANO_BODY_ON_FRAME_BENCHMARK_2026-12-10.md) — reported specifications are treated as unverified until checked against the primary MIIT/manufacturer record. The document compares Body-on-Frame vs Unibody and HEV vs PHEV while preserving PUI89's Full HEV, RWD-first/AWD-under-study direction and zero-China-dependence rule. Benchmark only; no platform or production decision changed.
 
 - [Global Automotive Brand Benchmark — 2026-12-11](docs/PUI89_GLOBAL_AUTOMOTIVE_BRAND_BENCHMARK_2026-12-11.md) — nine eligible non-China brands from the reported January–October 2026 global brand ranking; includes comparative research questions and mandatory media rights/origin/training gates. BYD excluded. Benchmark only; no vehicle or supplier decision changed.
+
+
+## Founder directive — ZERO HUMAN LABELING (2026-12-13)
+
+This project is governed by the PUI89 portfolio-wide rule covering **all six products × all 12 research topics = 72 workstreams**. No person or contractor may manually label images or video, draw bounding boxes or segmentation masks, classify frames, track objects by hand, or create per-sample annotation records.
+
+All preliminary labels and assessments must be generated automatically using task-appropriate pretrained models (after rights/origin/security screening), self-/weak-supervised learning, programmatic rules, confidence-gated pseudo-labeling, geometry, calibrated sensor measurements, simulation or synthetic data. Machine-generated labels must be traceable and must not be treated as independent ground truth. Use UNKNOWN/abstention when evidence is insufficient.
+
+Zero human labeling does not waive commercial AI-training rights, provenance, privacy, security, PUI89 origin/control, safety or independent-evaluation gates. If no independent reference exists, report NOT_EVALUABLE rather than inventing metrics.
+
+**Status:** Founder-approved requirement. This README update does not claim that all automatic pipelines are implemented, trained, tested or validated.
