@@ -9,9 +9,9 @@
 | Check | Result | Scope |
 |---|---|---|
 | Independent deterministic-rule assertions | PASS — 10/10 | Re-executed equivalent decision rules in an isolated Python session |
-| Committed unittest module | ADDED / NOT RUN | tests/test_hev_flood_safety.py |
+| Committed unittest module | ADDED; 10/10 PASS in local mirror | tests/test_hev_flood_safety.py |
 | Committed Python module execution | NOT VERIFIED | src/pui89_suv/hev_flood_safety.py |
-| JSON fixture execution | NOT RUN | tests/fixtures/hev_flood_scenarios.json |
+| JSON fixture integration | 9/9 scenarios matched; 3/3 integration tests PASS in local mirror | tests/fixtures/hev_flood_scenarios.json; tests/test_hev_flood_fixtures.py |
 | Dashboard browser verification | NOT RUN | Static HTML authored; no browser test |
 | Vehicle/bench/HIL testing | NOT PERFORMED | No hardware or vehicle integration |
 | Supplier/parts qualification | NOT PERFORMED | Register is an empty planning template |
@@ -51,4 +51,4 @@ All 10 independent assertions passed. These assertions checked the intended dete
 
 A repository integration test has now been added at `tests/test_hev_flood_fixtures.py`. It loads the committed JSON fixture file, checks the synthetic-only evidence marker and unique scenario IDs, applies each fixture (including per-signal STALE status) to the committed assessment engine, and compares the actual state with the declared expected state. It also guards against presenting a synthetic NORMAL result as a safety clearance.
 
-**Status: IMPLEMENTED / NOT YET RUN.** The test file is committed on this branch, but neither this new integration test nor the repository test suite has been executed in a repository runtime. No passing test result is claimed.
+**Status: IMPLEMENTED / LOCAL-MIRROR TEST PASS.** The 10 unit tests and 3 integration tests passed (13/13) in an isolated local mirror reconstructed from the fetched branch source and fixture content. All 9 fixture scenarios matched their expected states. This was not a run from a Git checkout, is not CI evidence, and does not establish physical vehicle safety. A clean checkout run remains a separate verification step.
