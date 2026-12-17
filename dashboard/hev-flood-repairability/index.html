@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PUI89 HEV Flood & Repairability — Research Dashboard</title>
+<style>
+:root{font-family:system-ui,Segoe UI,sans-serif;color:#172b3a;background:#f4f7f8}body{margin:0;padding:24px;max-width:1050px;margin:auto}h1{margin-bottom:6px}.muted{color:#536675}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}.card{background:white;border:1px solid #d7e0e5;border-radius:12px;padding:16px}.status{font-weight:700;padding:5px 9px;border-radius:6px;background:#e8edf0;display:inline-block}.UNKNOWN,.STOP_AND_RECOVER{background:#ffe5e5;color:#8b1e1e}.CAUTION{background:#fff0cc;color:#805400}.NORMAL{background:#e1f3e8;color:#17643b}label{display:block;margin:9px 0}input{margin-right:8px}button{padding:10px 14px;border:0;border-radius:8px;background:#145c70;color:white;font-weight:650;cursor:pointer}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f5f7f8;padding:12px;border-radius:8px}.notice{border-left:4px solid #b87900;padding:10px;background:#fff7e6}.small{font-size:.9rem}@media(max-width:600px){body{padding:14px}}
+</style>
+</head>
+<body>
+<h1>PUI89 HEV Flood & Repairability</h1>
+<p class="muted">Software research demonstrator · Full HEV scope · Read-only/advisory concept</p>
+<div class="notice"><strong>Safety notice:</strong> This dashboard is a static logic demonstrator, not connected to a vehicle and not a safety controller. It cannot determine whether a flooded vehicle is safe. Never use it to operate, isolate, open or repair high-voltage equipment. Arrange qualified inspection after flood exposure.</div>
+<div class="grid" style="margin-top:14px">
+<section class="card"><h2>Fault scenario simulator</h2><p class="small muted">Select simulated signal states. Missing/stale data must remain UNKNOWN.</p>
+<form id="scenario">
+<label><input type="checkbox" name="water">Water detected</label>
+<label><input type="checkbox" name="insulation">HV insulation fault</label>
+<label><input type="checkbox" name="temperature">Battery overtemperature</label>
+<label><input type="checkbox" name="bms" checked>BMS communication healthy</label>
+<label><input type="checkbox" name="sensor" checked>Water sensor healthy</label>
+<label><input type="checkbox" name="exposure">Flood exposure reported</label>
+<label><input type="checkbox" name="missing">Water signal missing/stale</label>
+<button type="submit">Assess simulated case</button>
+</form></section>
+<section class="card"><h2>Assessment</h2><div id="state" class="status UNKNOWN">NOT RUN</div><p id="recommendation">Run a synthetic scenario to see the deterministic result.</p><h3>Reasons</h3><ul id="reasons"><li>No scenario run yet.</li></ul></section>
+<section class="card"><h2>Service readiness</h2><ul><li>Critical parts register: template only</li><li>Supplier / origin qualification: open</li><li>Repair network: not selected</li><li>Loaner / mobility programme: not established</li><li>Service targets: TBD</li></ul></section>
+</div>
+<section class="card" style="margin-top:12px"><h2>Assessment JSON</h2><pre id="json">No result yet.</pre></section>
+<p class="muted small">Synthetic logic only. A NORMAL result means only that no fault was selected in this toy scenario; it is not a vehicle safety clearance. Missing data is never interpreted as safe.</p>
+<script>
+const form=document.getElementById('scenario');
+form.addEventListener('submit',function(event){
+ event.preventDefault();
+ const d=new FormData(form);
+ const missing=d.has('missing');
+ const critical=d.has('water')||d.has('insulation')||d.has('temperature')||!d.has('bms')||!d.has('sensor');
+ const exposure=d.has('exposure');
+ let state,recommendation,reasons=[];
+ if(d.has('water')) reasons.push('water_detected=TRUE');
+ if(d.has('insulation')) reasons.push('hv_insulation_fault=TRUE');
+ if(d.has('temperature')) reasons.push('battery_overtemperature=TRUE');
+ if(!d.has('bms')) reasons.push('bms_communication=FAULT');
+ if(!d.has('sensor')) reasons.push('water_sensor_health=FAULT');
+ if(exposure) reasons.push('FLOOD_EXPOSURE_REPORTED');
+ if(critical){
+  state='STOP_AND_RECOVER';
+  recommendation='Do not drive or repeatedly restart. Arrange recovery and inspection by an authorised, qualified HV technician.';
+ }else if(missing){
+  state='UNKNOWN';
+  recommendation='Safety state cannot be established. Missing/stale data is not proof of dry or safe conditions; arrange qualified inspection.';
+  reasons.push('INCOMPLETE_OR_INVALID_INPUT');
+ }else if(exposure){
+  state='CAUTION';
+  recommendation='Flood exposure is reported. Do not assume the vehicle is safe to drive; arrange qualified inspection.';
+ }else{
+  state='NORMAL';
+  recommendation='No simulated fault selected. This is not proof of vehicle safety and does not clear a vehicle after flood exposure.';
+  reasons.push('NO_SIMULATED_FAULT_IN_PROVIDED_SIGNALS');
+ }
+ const result={evidence_type:'SYNTHETIC_DEMO_ONLY',state,recommendation,reasons,disclaimer:'Not a vehicle safety system. No vehicle connection or HV control.'};
+ const badge=document.getElementById('state');badge.className='status '+state;badge.textContent=state;
+ document.getElementById('recommendation').textContent=recommendation;
+ const list=document.getElementById('reasons');list.replaceChildren();
+ reasons.forEach(x=>{const li=document.createElement('li');li.textContent=x;list.appendChild(li)});
+ document.getElementById('json').textContent=JSON.stringify(result,null,2);
+});
+</script>
+</body></html>
