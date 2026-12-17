@@ -3,13 +3,21 @@
   "project": "PUI89 AI Global SUV",
   "source_type": "SYNTHETIC_SIMULATED",
   "test_suite": "test_suv_workstreams.py",
-  "tests_failed": 0,
   "tests_passed": 20,
+  "tests_failed": 0,
+  "sample_results": {
+    "WS-02_peak_temperature_c": 26.107856869707167,
+    "WS-03_body_acceleration_rms_m_s2": 0.6597461113824272,
+    "WS-04_rule_triggered_hypotheses": ["battery_overtemperature"],
+    "WS-05_gross_wheel_energy_proxy_kwh": 1.664033369833024,
+    "WS-05_potential_regen_energy_proxy_kwh": 0.009548392485280366
+  },
   "water_assessment": "UNKNOWN_DO_NOT_ENTER",
   "workstreams": {
     "WS-02": "SIMULATED_NOT_BATTERY_VALIDATED",
     "WS-03": "SIMULATED_NOT_RIDE_VALIDATED",
     "WS-04": "RULE_BASED_DIAGNOSTIC_NOT_ML_OR_VEHICLE_VALIDATED",
     "WS-05": "ESTIMATE_NOT_ROUTE_OR_VEHICLE_VALIDATED"
-  }
+  },
+  "caveat": "Sample values are outputs of illustrative synthetic parameters, not PUI89 vehicle specifications, real-world performance, fuel economy, or safety validation."
 }
