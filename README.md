@@ -542,3 +542,6 @@ See the [PUI89 SUV Five Intelligence Workstreams 2027](docs/PUI89_SUV_FIVE_INTEL
 ## Vehicle Dynamics & Electrified Drivetrain Engineering — 2026-12-17
 
 The five approved engineering packages **SUV-D01 Intelligent Torque Distribution, SUV-D02 Predictive Vehicle Dynamics, SUV-D03 Battery & Motor Thermal Intelligence, SUV-D04 Adaptive Regenerative Braking, and SUV-D05 Terrain-Aware Energy Optimization** are specified in the [bilingual engineering work-package document](docs/PUI89_SUV_DYNAMICS_AND_ELECTRIFIED_DRIVETRAIN_WORK_PACKAGES_V1.0.md). They map onto existing WS-01–WS-05; they do not create duplicate AI workstreams or products. The current RWD Full HEV-first decision remains unchanged; future E-AWD is conditional. PUI89 AI remains advisory/read-only with no actuator command path. Document status: DOCUMENTED / SPECIFIED; software implementation, tests, physical integration and validation are not claimed by this document.
+
+
+**Software baseline update — 2026-12-17:** deterministic, standard-library-only screening models for D01–D05 are implemented in `pui89_car/suv_dynamics.py`. Local unit tests: **15/15 PASS** (`tests/test_suv_dynamics.py`). These are simplified synthetic research models only; no vehicle calibration, hardware integration, OEM control, road testing or physical validation is claimed. No GitHub Actions were run.
