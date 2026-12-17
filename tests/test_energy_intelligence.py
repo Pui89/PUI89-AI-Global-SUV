@@ -53,6 +53,8 @@ class EnergyIntelligenceTests(unittest.TestCase):
         self.assertEqual(result["allocated_kw"]["safety_critical_aux_kw"], 5)
         self.assertEqual(result["allocated_kw"]["traction_kw"], 2)
         self.assertEqual(result["allocated_kw"]["comfort_aux_kw"], 0)
+        # Total demand is 29 kW; 7 kW is available and allocated.
+        # The remaining 22 kW is unmet demand.
         self.assertEqual(result["unmet_demand_kw"], 22)
 
     def test_degraded_mode_never_claims_control(self):
