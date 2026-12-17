@@ -10,7 +10,7 @@ production fuel-economy estimator.
 From the repository root:
 
 ```bash
-python -m unittest tests.test_hev_energy -v
+python -m unittest discover -s tests -p 'test_hev_energy.py' -v
 python scripts/run_ws01_hev_energy.py --output artifacts/ws01-hev-energy
 ```
 
