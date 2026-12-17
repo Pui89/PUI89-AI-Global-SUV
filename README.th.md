@@ -351,3 +351,8 @@ Console สำหรับผู้ขับขี่ที่เสนอจะ
 เพิ่มชุดงานวิศวกรรมแบบเริ่มจากซอฟต์แวร์ 5 ชุด โดยใช้ PUI89 Shared AI Core ร่วมกัน ได้แก่ **(1) HEV Energy Intelligence, (2) Battery & Thermal Intelligence, (3) Ride Comfort Intelligence, (4) Vehicle Digital Twin & Predictive Maintenance และ (5) Predictive Route & Energy Advisor** ชุดงานเหล่านี้ต่อยอดจาก Road/Flood Perception, 360° Awareness, Vibration Detection, Local Console และงานวิจัย V01/V02 ที่มีอยู่แล้ว ไม่ใช่ผลิตภัณฑ์ใหม่ 5 รายการหรือการสร้างงานซ้ำ
 
 อ่าน [เอกสารข้อกำหนด 5 ชุดความฉลาดสำหรับ PUI89 SUV ปี 2027](docs/PUI89_SUV_FIVE_INTELLIGENCE_WORKSTREAMS_2027.md) ซึ่งกำหนดขอบเขต อินพุต/เอาต์พุต Ground Truth จากฟิสิกส์และข้อมูลสังเคราะห์ ตัวชี้วัด ลำดับพัฒนาแบบไม่เสียค่าใช้จ่าย และเกณฑ์ตรวจรับ สถานะปัจจุบัน: **DOCUMENTED / PROPOSED; ยังไม่ยืนยันการ Implement, Training, Testing, Vehicle Integration หรือ Validation** AI ให้คำแนะนำเท่านั้นและห้ามควบคุมระบบรถที่เกี่ยวข้องกับความปลอดภัย
+
+
+## ข้อกำหนดป้องกันน้ำท่วมแบตเตอรี่ HEV การซ่อมบำรุง และความต่อเนื่องในการเดินทาง
+
+อ่าน [PUI89 HEV Battery Flood Protection, Repairability & Mobility Continuity Requirements v1.0](docs/PUI89_HEV_BATTERY_FLOOD_REPAIRABILITY_MOBILITY_CONTINUITY_V1.0.md) ซึ่งใช้กับรถ Full HEV ไม่ใช่เฉพาะ BEV ครอบคลุมการป้องกันน้ำของแบตเตอรี่แรงดันสูง การแยกวงจรและติดตามความปลอดภัย การตรวจจับน้ำเข้า การวินิจฉัยแบตเตอรี่แบบอ่านอย่างเดียว การซ่อมและความพร้อมอะไหล่ ตลอดจนความต่อเนื่องในการเดินทางเมื่อรถใช้งานไม่ได้ สถานะ: **DOCUMENTED / PROPOSED; ยังไม่ยืนยันการ Implement, Bench Testing, Vehicle Integration, Supplier Qualification หรือ Physical Validation** เป้าหมายลุยน้ำ 700 มม. ยังไม่ผ่านการตรวจสอบ AI ให้คำแนะนำเท่านั้น และงานระบบแรงดันสูงต้องดำเนินการโดยช่างผู้มีคุณสมบัติเท่านั้น
