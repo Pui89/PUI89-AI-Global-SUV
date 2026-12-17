@@ -51,6 +51,8 @@ class HEVParameters:
         )
         if any(not math.isfinite(x) or x <= 0 for x in positive):
             raise ValueError("mass, area, efficiencies, capacity and power must be finite and > 0")
+        if self.drivetrain_efficiency > 1 or self.engine_efficiency > 1:
+            raise ValueError("efficiencies must be in (0, 1]")
         if not (0 < self.drag_coefficient < 2):
             raise ValueError("drag_coefficient must be between 0 and 2")
         if not (0 <= self.rolling_resistance < 1):
@@ -63,6 +65,8 @@ class HEVParameters:
             raise ValueError("regen_efficiency must be in [0, 1]")
         if not math.isfinite(self.accessory_power_w) or self.accessory_power_w < 0:
             raise ValueError("accessory_power_w must be finite and >= 0")
+        if not math.isfinite(self.max_regen_power_kw) or self.max_regen_power_kw < 0:
+            raise ValueError("max_regen_power_kw must be finite and >= 0")
         if not math.isfinite(self.max_regen_power_kw) or self.max_regen_power_kw < 0:
             raise ValueError("max_regen_power_kw must be finite and >= 0")
 
