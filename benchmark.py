@@ -76,9 +76,9 @@ def main():
     a=ap.parse_args()
     cases=generate_cases(a.seed,a.per_package); summary=evaluate(cases)
     out=Path(a.out); out.mkdir(parents=True,exist_ok=True)
-    jsonl="".join(_canonical(c)+"\\n" for c in cases)
+    jsonl="".join(_canonical(c)+"\n" for c in cases)
     (out/"scenarios.jsonl").write_text(jsonl,encoding="utf-8")
-    summary_text=json.dumps(summary,indent=2,sort_keys=True)+"\\n"
+    summary_text=json.dumps(summary,indent=2,sort_keys=True)+"\n"
     (out/"summary.json").write_text(summary_text,encoding="utf-8")
     manifest={"benchmark":"PUI89 SUV-D01..D05 synthetic engineering screening benchmark","seed":a.seed,
       "scenario_count":len(cases),"source_type":"SYNTHETIC_SIMULATED",
@@ -86,7 +86,7 @@ def main():
       "sha256_summary_json":hashlib.sha256(summary_text.encode()).hexdigest(),
       "ground_truth":"deterministic model outputs from declared parameters; not physical ground truth",
       "rights":"No external datasets or assets used","status":"SOFTWARE_SYNTHETIC_BENCHMARK_ONLY"}
-    (out/"manifest.json").write_text(json.dumps(manifest,indent=2,sort_keys=True)+"\\n",encoding="utf-8")
+    (out/"manifest.json").write_text(json.dumps(manifest,indent=2,sort_keys=True)+"\n",encoding="utf-8")
     print(json.dumps({"summary":summary,"manifest":manifest},indent=2,sort_keys=True))
     if not summary["pass"]: raise SystemExit(1)
 
