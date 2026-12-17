@@ -545,3 +545,8 @@ The five approved engineering packages **SUV-D01 Intelligent Torque Distribution
 
 
 **Software baseline update — 2026-12-17:** deterministic, standard-library-only screening models for D01–D05 are implemented in `pui89_car/suv_dynamics.py`. Local unit tests: **15/15 PASS** (`tests/test_suv_dynamics.py`). These are simplified synthetic research models only; no vehicle calibration, hardware integration, OEM control, road testing or physical validation is claimed. No GitHub Actions were run.
+
+
+## Synthetic Vehicle Engineering Benchmark — D01–D05
+
+The deterministic benchmark generator is implemented in `benchmark.py`, with reproducibility/invariant tests in `tests/test_benchmark.py` and the protocol in [PUI89 SUV Synthetic Engineering Benchmark v1.0](docs/PUI89_SUV_SYNTHETIC_ENGINEERING_BENCHMARK_V1.0.md). Default scope: 100 synthetic scenarios per package (500 total), fixed seed 8901, deterministic model outputs and SHA-256 provenance manifests. The benchmark contains no external datasets or assets. **Execution status: NOT YET VERIFIED in this repository update**; run the documented local commands before reporting a benchmark PASS. Synthetic model consistency is not physical ground truth, vehicle calibration, road testing, or safety validation. No GitHub Actions were run.
