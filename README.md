@@ -553,5 +553,6 @@ The free-first prototype adds a deterministic, advisory-only fault assessment mo
 - [Parts risk register template](docs/PUI89_HEV_PARTS_RISK_REGISTER_V1.0.csv)
 - [Repair and mobility continuity workflow](docs/PUI89_HEV_MOBILITY_CONTINUITY_WORKFLOW_V1.0.md)
 - [Static research dashboard](dashboard/hev-flood-repairability/index.html)
+- [Verification record and test limitations](docs/PUI89_HEV_FLOOD_PROTOTYPE_VERIFICATION_RECORD_V1.0.md)
 
 The engine treats missing/stale/invalid inputs as UNKNOWN, prioritises critical simulated faults as STOP_AND_RECOVER, and never issues vehicle commands. The dashboard is a standalone demonstrator and is not connected to a vehicle. **Code and test cases are committed; test execution and results are not yet verified.** No GitHub Actions were triggered.
