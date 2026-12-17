@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "evidence_type": "SYNTHETIC_TEST_FIXTURE_NOT_VEHICLE_DATA",
+  "scenarios": [
+    {"id":"S00","name":"nominal_simulated","expected":"NORMAL","signals":{"water_detected":false,"hv_insulation_fault":false,"battery_overtemperature":false,"bms_communication":true,"water_sensor_health":true,"flood_exposure_reported":false}},
+    {"id":"S01","name":"water_detected","expected":"STOP_AND_RECOVER","signals":{"water_detected":true,"hv_insulation_fault":false,"battery_overtemperature":false,"bms_communication":true,"water_sensor_health":true,"flood_exposure_reported":true}},
+    {"id":"S02","name":"insulation_fault","expected":"STOP_AND_RECOVER","signals":{"water_detected":false,"hv_insulation_fault":true,"battery_overtemperature":false,"bms_communication":true,"water_sensor_health":true,"flood_exposure_reported":false}},
+    {"id":"S03","name":"battery_overtemperature","expected":"STOP_AND_RECOVER","signals":{"water_detected":false,"hv_insulation_fault":false,"battery_overtemperature":true,"bms_communication":true,"water_sensor_health":true,"flood_exposure_reported":false}},
+    {"id":"S04","name":"bms_communication_loss","expected":"STOP_AND_RECOVER","signals":{"water_detected":false,"hv_insulation_fault":false,"battery_overtemperature":false,"bms_communication":false,"water_sensor_health":true,"flood_exposure_reported":false}},
+    {"id":"S05","name":"water_sensor_fault","expected":"STOP_AND_RECOVER","signals":{"water_detected":false,"hv_insulation_fault":false,"battery_overtemperature":false,"bms_communication":true,"water_sensor_health":false,"flood_exposure_reported":false}},
+    {"id":"S06","name":"reported_flood_exposure","expected":"CAUTION","signals":{"water_detected":false,"hv_insulation_fault":false,"battery_overtemperature":false,"bms_communication":true,"water_sensor_health":true,"flood_exposure_reported":true}},
+    {"id":"S07","name":"missing_water_signal","expected":"UNKNOWN","signals":{"hv_insulation_fault":false,"battery_overtemperature":false,"bms_communication":true,"water_sensor_health":true,"flood_exposure_reported":false}},
+    {"id":"S08","name":"stale_water_signal","expected":"UNKNOWN","statuses":{"water_detected":"STALE"},"signals":{"water_detected":false,"hv_insulation_fault":false,"battery_overtemperature":false,"bms_communication":true,"water_sensor_health":true,"flood_exposure_reported":false}}
+  ]
+}
