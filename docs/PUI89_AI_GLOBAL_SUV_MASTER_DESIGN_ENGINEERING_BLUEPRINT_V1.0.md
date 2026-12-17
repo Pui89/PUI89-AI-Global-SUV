@@ -359,3 +359,14 @@ Evaluate qualified supplier and service ecosystems in Thailand/ASEAN, Japan, Sou
 
 Measure serviceability through timed technician tasks, tool/access requirements, diagnostic fault-injection tests, post-repair verification, parts interchangeability evidence and regional availability data. High-voltage systems require trained technicians and approved isolation/service procedures. PUI89 AI remains advisory and read-only; it must not clear safety faults or command vehicle control systems.
 
+
+
+## 10. Five additional intelligence workstreams for 2027
+
+The product-specific software research plan is extended by five bounded workstreams: HEV Energy Intelligence; Battery & Thermal Intelligence; Ride Comfort Intelligence; Vehicle Digital Twin & Predictive Maintenance; and Predictive Route & Energy Advisor. These workstreams reuse the Shared AI Core and complement existing road/flood perception, 360-degree awareness, vibration detection, offline intelligence, local-console and V01/V02 research. They must not duplicate those existing scopes.
+
+The controlled specification is [PUI89 SUV Five Intelligence Workstreams 2027](PUI89_SUV_FIVE_INTELLIGENCE_WORKSTREAMS_2027.md). Initial work is software-only and synthetic/physics-grounded. Each workstream defines inputs, outputs, ground-truth sources, metrics, limitations and evidence gates. No physical vehicle or powertrain integration is implied.
+
+**Mandatory boundaries:** AI remains advisory-only; no steering, throttle, braking, propulsion, charging, battery-protection or high-voltage-isolation commands. Vehicle data is read-only through authorised interfaces. Missing, stale, conflicting or unsupported inputs produce UNKNOWN / ABSTAIN. Synthetic and physical evidence remain separate. No human annotation, pseudo-labels or AI-generated ground truth. Initial execution uses free local tools; no paid API, hosted GPU, paid cloud or unapproved CI workflow.
+
+**Status at addition:** DOCUMENTED / PROPOSED. Simulator implementation, ground-truth generation, model training, baseline testing, robustness testing, Shared AI Core conformance, physical integration and vehicle validation remain NOT YET VERIFIED.
