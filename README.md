@@ -7,7 +7,7 @@
 
 [English project page](https://pui89.github.io/ai-global-suv.html) · [ภาษาไทย](https://pui89.github.io/ai-global-suv-th.html) · [PUI89 portfolio](https://pui89.github.io/)
 
-![PUI89 AI Global SUV concept](assets/images/pui89-ai-global-suv-concept.svg)
+![PUI89 AI Global SUV concept](https://pui89.github.io/assets/images/pui89-ai-global-suv-concept.svg)
 
 *Concept artwork only. It is not a production vehicle, selected platform or functioning prototype.*
 
