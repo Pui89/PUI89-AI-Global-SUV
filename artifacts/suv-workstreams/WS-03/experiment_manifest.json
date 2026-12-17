@@ -1,0 +1,14 @@
+{
+  "evidence_separation": "synthetic_simulator_state_is_not_physical_vehicle_evidence",
+  "ground_truth_source": "deterministic_quarter_car_simulator_state",
+  "input_sha256": "dfd78cc35841a75711b6798d22ba90b7ca27b8849ccb54692dc7de3806bc283d",
+  "label_policy": "no_human_annotation_no_pseudo_labels_no_ai_ground_truth",
+  "manifest_version": "1.0",
+  "output_sha256": "6bbef92bcb6a49060553c58d9ac58663054e7da6ed4ddfc8acf0aee60c5364ce",
+  "product": "PUI89 AI Global SUV",
+  "seed": 8901,
+  "seed_used": false,
+  "source_type": "SYNTHETIC_SIMULATED",
+  "status": "SIMULATED_NOT_RIDE_VALIDATED",
+  "workstream": "WS-03"
+}

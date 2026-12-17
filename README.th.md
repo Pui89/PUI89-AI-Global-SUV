@@ -346,8 +346,8 @@ Console สำหรับผู้ขับขี่ที่เสนอจะ
 เอกสาร [PUI89 SUV Requirements Traceability & DVP&R v1.0](docs/PUI89_SUV_REQUIREMENTS_TRACEABILITY_DVPR_V1.0.md) เชื่อมโยงข้อกำหนดรถกับวิธีตรวจสอบ หลักฐาน และ Gate ก่อนจำหน่าย เกณฑ์ตัวเลขยังเป็น TBD จนกว่าจะยืนยันประเภทรถ ตลาด และสถาปัตยกรรมวิศวกรรม เอกสารนี้เป็นแผนงาน ไม่ใช่หลักฐานการทดสอบต้นแบบหรือการรับรอง
 
 
-## แผนเพิ่ม 5 ชุดความฉลาดสำหรับ SUV ปี 2027 — ข้อเสนอเพิ่มเติม
+## การพัฒนา 5 ชุดความฉลาดสำหรับ SUV ปี 2027
 
 เพิ่มชุดงานวิศวกรรมแบบเริ่มจากซอฟต์แวร์ 5 ชุด โดยใช้ PUI89 Shared AI Core ร่วมกัน ได้แก่ **(1) HEV Energy Intelligence, (2) Battery & Thermal Intelligence, (3) Ride Comfort Intelligence, (4) Vehicle Digital Twin & Predictive Maintenance และ (5) Predictive Route & Energy Advisor** ชุดงานเหล่านี้ต่อยอดจาก Road/Flood Perception, 360° Awareness, Vibration Detection, Local Console และงานวิจัย V01/V02 ที่มีอยู่แล้ว ไม่ใช่ผลิตภัณฑ์ใหม่ 5 รายการหรือการสร้างงานซ้ำ
 
-อ่าน [เอกสารข้อกำหนด 5 ชุดความฉลาดสำหรับ PUI89 SUV ปี 2027](docs/PUI89_SUV_FIVE_INTELLIGENCE_WORKSTREAMS_2027.md) ซึ่งกำหนดขอบเขต อินพุต/เอาต์พุต Ground Truth จากฟิสิกส์และข้อมูลสังเคราะห์ ตัวชี้วัด ลำดับพัฒนาแบบไม่เสียค่าใช้จ่าย และเกณฑ์ตรวจรับ สถานะปัจจุบัน: **DOCUMENTED / PROPOSED; ยังไม่ยืนยันการ Implement, Training, Testing, Vehicle Integration หรือ Validation** AI ให้คำแนะนำเท่านั้นและห้ามควบคุมระบบรถที่เกี่ยวข้องกับความปลอดภัย
+อ่าน [เอกสารข้อกำหนด 5 ชุดความฉลาดสำหรับ PUI89 SUV ปี 2027](docs/PUI89_SUV_FIVE_INTELLIGENCE_WORKSTREAMS_2027.md) ซึ่งกำหนดขอบเขต อินพุต/เอาต์พุต Ground Truth จากฟิสิกส์และข้อมูลสังเคราะห์ ตัวชี้วัด ลำดับพัฒนาแบบไม่เสียค่าใช้จ่าย และเกณฑ์ตรวจรับ สถานะปัจจุบัน: **WS-01 IMPLEMENTED อยู่บน main; WS-02–WS-05 IMPLEMENTED ใน Draft PR นี้ และทดสอบ Unit Tests ในเครื่องผ่าน 20 กรณี** ส่วนการทดสอบ WS-01 ยังไม่ได้รันในรอบนี้ การสอบเทียบกับรถจริง การฝึกโมเดล การเชื่อมต่อรถ การทดสอบถนน และการตรวจสอบความปลอดภัยยัง NOT STARTED / NOT VERIFIED AI ให้คำแนะนำเท่านั้นและห้ามควบคุมระบบรถที่เกี่ยวข้องกับความปลอดภัย
