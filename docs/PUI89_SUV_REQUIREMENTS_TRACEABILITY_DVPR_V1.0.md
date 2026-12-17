@@ -106,3 +106,21 @@ Every TBD must be assigned an owner and closed with approved evidence before the
 - **NOT AUTHORIZED:** procurement, physical build, public-road test, certification claims, production or sale.
 
 **Release rule:** no safety-critical requirement may be waived by AI, schedule pressure or commercial preference. Any change affecting mass, structure, tyres, brakes, powertrain, battery, roof module, software or supplier origin requires impact analysis and regression verification.
+
+
+## 8. HEV Battery Flood, Repairability & Mobility Continuity Addendum
+
+This addendum maps the detailed requirement baseline in [PUI89 HEV Battery Flood Protection, Repairability & Mobility Continuity Requirements v1.0](PUI89_HEV_BATTERY_FLOOD_REPAIRABILITY_MOBILITY_CONTINUITY_V1.0.md) into the vehicle-level DVP&R. These rows are planning requirements; none is a completed test.
+
+| ID | System | Requirement / design intent | Method | Evidence / acceptance closure | Status |
+|---|---|---|---|---|---|
+| SUV-HVF-001 | HEV HV battery flood protection | Define protected zones, sealing, drainage, ageing, corrosion and post-exposure inspection for battery and HV interfaces | A/I/T | Approved architecture, environmental profile, component test results and post-test inspection | PROPOSED |
+| SUV-HVF-002 | HV isolation and safety monitoring | Define safe-state, fault detection, isolation and restart-inhibit requirements for flood-related HV hazards | A/T/R | Hazard analysis, fault matrix, qualified bench/HIL evidence and applicable regulatory review | PROPOSED |
+| SUV-HVF-003 | Water ingress detection | Detect water/moisture and sensor faults; distinguish confirmed, suspected, stale, missing and unknown states | A/T | Sensor coverage, calibration, false/missed detection, latency and fault-injection report | PROPOSED |
+| SUV-HVF-004 | Battery diagnostics | Provide authorised read-only battery diagnostics with provenance, quality flags and clear separation of measured/estimated data | I/A/T | Signal dictionary, interface authorisation, reference comparison and data-quality report | PROPOSED |
+| SUV-HVF-005 | Parts availability and repairability | Define safe serviceable boundaries, traceable parts, qualified second sources and critical-parts risk controls | A/I/D | Approved service strategy, origin dossier, supplier qualification, parts-risk register and repair task study | PROPOSED |
+| SUV-HVF-006 | Emergency mobility continuity | Define recovery, case ownership, repair-state communication, parts escalation and alternative mobility policy options | I/D | Tabletop exercise, case records, escalation evidence and approved customer policy | PROPOSED |
+
+**Software prototype boundary:** the deterministic Python assessment engine and static dashboard are synthetic research tools only. They do not connect to a vehicle, replace the battery-management system, operate HV isolation or establish physical safety. Software unit tests cannot close the physical environmental, electrical, repairability or regulatory verification rows.
+
+**Current evidence state:** requirement and software artefacts are committed on the feature branch. Test execution, test results, bench validation, supplier qualification and physical vehicle validation remain NOT YET VERIFIED.
