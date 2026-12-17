@@ -192,9 +192,9 @@ Keep synthetic and physical evidence in separate directories and reports. Never 
 |---|---|
 | Founder direction to study D01–D05 | APPROVED |
 | Engineering scope and safety boundaries | DOCUMENTED in this proposal |
-| Python models / generators | NOT YET IMPLEMENTED by this document |
-| Unit tests | NOT YET RUN |
-| Synthetic benchmark results | NOT YET AVAILABLE |
+| Python models | IMPLEMENTED — deterministic screening models in `pui89_car/suv_dynamics.py` |
+| Unit tests | 15/15 PASS — local standard-library `unittest`, 2026-12-17 |
+| Synthetic benchmark report / scenario dataset | NOT YET GENERATED |
 | Shared AI Core conformance | NOT YET VERIFIED |
 | Physical hardware / vehicle integration | NOT STARTED |
 | Vehicle, safety and regulatory validation | NOT STARTED |
