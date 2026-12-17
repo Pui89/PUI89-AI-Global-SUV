@@ -4,7 +4,7 @@
 
 [English](README.md) · [ภาษาไทย](README.th.md) · [เว็บไซต์ภาษาอังกฤษ](https://pui89.github.io/ai-global-suv.html) · [เว็บไซต์ภาษาไทย](https://pui89.github.io/ai-global-suv-th.html) · [PUI89 Portfolio](https://pui89.github.io/)
 
-![แนวคิด PUI89 AI Global SUV](assets/images/pui89-ai-global-suv-concept.svg)
+![แนวคิด PUI89 AI Global SUV](https://pui89.github.io/assets/images/pui89-ai-global-suv-concept.svg)
 
 *ภาพแนวคิดเท่านั้น ไม่ใช่รถผลิตจริง แพลตฟอร์มที่เลือกแล้ว หรือต้นแบบที่ใช้งานได้*
 
