@@ -359,3 +359,8 @@ Console สำหรับผู้ขับขี่ที่เสนอจะ
 
 
 **อัปเดตซอฟต์แวร์ — 17 ธันวาคม 2026:** Implement แบบจำลองคำนวณเบื้องต้นแบบกำหนดแน่นอนสำหรับ D01–D05 โดยใช้ Python Standard Library ใน `pui89_car/suv_dynamics.py` แล้ว ทดสอบ Unit Tests ในเครื่องผ่าน **15/15 กรณี** ที่ `tests/test_suv_dynamics.py` แบบจำลองเป็นงานวิจัยสังเคราะห์อย่างง่ายเท่านั้น ยังไม่มีการปรับเทียบกับรถจริง เชื่อมต่อฮาร์ดแวร์ ใช้ควบคุม OEM ทดสอบถนน หรือยืนยันทางกายภาพ และไม่ได้เรียกใช้ GitHub Actions
+
+
+## Synthetic Vehicle Engineering Benchmark — D01–D05
+
+Implement ตัวสร้าง Benchmark แบบกำหนดแน่นอนใน `benchmark.py` พร้อม Unit Tests ด้านการทำซ้ำและ Invariant ใน `tests/test_benchmark.py` และระเบียบวิธีใน [PUI89 SUV Synthetic Engineering Benchmark v1.0](docs/PUI89_SUV_SYNTHETIC_ENGINEERING_BENCHMARK_V1.0.md) ค่าเริ่มต้น 100 สถานการณ์สังเคราะห์ต่อชุดงาน รวม 500 กรณี ใช้ Seed 8901 พร้อม Manifest และ SHA-256 เพื่อตรวจสอบแหล่งที่มา ไม่มีการใช้ Dataset หรือ Asset ภายนอก **สถานะการรัน: NOT YET VERIFIED ในการอัปเดต Repository รอบนี้** ต้องรันคำสั่งทดสอบในเครื่องตามเอกสารก่อนรายงาน PASS ผลความสอดคล้องของแบบจำลองสังเคราะห์ไม่ใช่ Ground Truth ทางกายภาพ ไม่ใช่การปรับเทียบรถจริง การทดสอบถนน หรือการยืนยันความปลอดภัย และไม่ได้เรียกใช้ GitHub Actions
