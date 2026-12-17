@@ -537,3 +537,8 @@ The [PUI89 SUV Requirements Traceability & DVP&R v1.0](docs/PUI89_SUV_REQUIREMEN
 The SUV programme adds five bounded, software-first engineering workstreams while reusing PUI89 Shared AI Core: **(1) HEV Energy Intelligence, (2) Battery & Thermal Intelligence, (3) Ride Comfort Intelligence, (4) Vehicle Digital Twin & Predictive Maintenance, and (5) Predictive Route & Energy Advisor.** These complement existing road/flood perception, 360° awareness, vibration detection, local-console and V01/V02 research; they are not duplicate products or claims of implemented features.
 
 See the [PUI89 SUV Five Intelligence Workstreams 2027](docs/PUI89_SUV_FIVE_INTELLIGENCE_WORKSTREAMS_2027.md) for scope, inputs/outputs, physics-based synthetic ground truth, metrics, free-first stages and acceptance gates. Current status: **DOCUMENTED / PROPOSED; implementation, training, testing, vehicle integration and validation NOT YET VERIFIED.** AI remains advisory-only; no safety-critical vehicle control is permitted.
+
+
+## HEV Battery Flood Protection, Repairability & Mobility Continuity
+
+The [PUI89 HEV Battery Flood Protection, Repairability & Mobility Continuity Requirements v1.0](docs/PUI89_HEV_BATTERY_FLOOD_REPAIRABILITY_MOBILITY_CONTINUITY_V1.0.md) applies to the Full HEV architecture, not only BEVs. It defines HV battery flood protection, isolation and safety monitoring, water-ingress detection, read-only battery diagnostics, repairability/parts resilience and emergency mobility continuity. Status: **DOCUMENTED / PROPOSED; implementation, bench testing, vehicle integration, supplier qualification and physical validation NOT YET VERIFIED.** The 700 mm wading objective remains unvalidated; AI is advisory-only and HV work is restricted to qualified technicians.
