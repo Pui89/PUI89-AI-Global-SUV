@@ -367,5 +367,6 @@ Console สำหรับผู้ขับขี่ที่เสนอจะ
 - [ทะเบียนความเสี่ยงอะไหล่](docs/PUI89_HEV_PARTS_RISK_REGISTER_V1.0.csv)
 - [ขั้นตอนซ่อมและช่วยเหลือการเดินทาง](docs/PUI89_HEV_MOBILITY_CONTINUITY_WORKFLOW_V1.0.md)
 - [Static Research Dashboard](dashboard/hev-flood-repairability/index.html)
+- [บันทึกผลตรวจสอบและข้อจำกัดการทดสอบ](docs/PUI89_HEV_FLOOD_PROTOTYPE_VERIFICATION_RECORD_V1.0.md)
 
 Engine จะจัดข้อมูลที่หายไป/เก่า/ไม่ถูกต้องเป็น UNKNOWN ให้ความสำคัญกับความผิดปกติสำคัญเป็น STOP_AND_RECOVER และไม่มีคำสั่งควบคุมรถ Dashboard ไม่เชื่อมต่อรถจริง **เพิ่มโค้ดและกรณีทดสอบแล้ว แต่ยังไม่ได้ยืนยันผลการรัน Tests** ไม่มีการเรียกใช้ GitHub Actions
