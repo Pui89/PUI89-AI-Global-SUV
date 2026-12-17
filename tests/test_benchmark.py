@@ -50,6 +50,6 @@ class SyntheticBenchmarkTests(unittest.TestCase):
         uphill=estimate_terrain_energy(2000,1000,15,.08,.012,.32,2.8)
         self.assertGreater(uphill.net_wheel_energy_j,flat.net_wheel_energy_j)
         with self.assertRaises(ValueError):
-            estimate_terrain_energy(2000,1000,15,1.57079632679,.012,.32,2.8)
+            estimate_terrain_energy(2000,1000,15,1.5707963267948966,.012,.32,2.8)
 
 if __name__=="__main__": unittest.main()
