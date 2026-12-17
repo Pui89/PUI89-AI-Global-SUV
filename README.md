@@ -537,3 +537,8 @@ The [PUI89 SUV Requirements Traceability & DVP&R v1.0](docs/PUI89_SUV_REQUIREMEN
 The SUV programme adds five bounded, software-first engineering workstreams while reusing PUI89 Shared AI Core: **(1) HEV Energy Intelligence, (2) Battery & Thermal Intelligence, (3) Ride Comfort Intelligence, (4) Vehicle Digital Twin & Predictive Maintenance, and (5) Predictive Route & Energy Advisor.** These complement existing road/flood perception, 360° awareness, vibration detection, local-console and V01/V02 research; they are not duplicate products or claims of implemented features.
 
 See the [PUI89 SUV Five Intelligence Workstreams 2027](docs/PUI89_SUV_FIVE_INTELLIGENCE_WORKSTREAMS_2027.md) for scope, inputs/outputs, physics-based synthetic ground truth, metrics, free-first stages and acceptance gates. Current status: **WS-01 IMPLEMENTED on main; WS-02–WS-05 IMPLEMENTED on the current draft branch with 20 local unit tests passing for WS-02–WS-05.** WS-01 tests are not yet executed in this run. Physical calibration, training, vehicle integration, road testing and validation remain NOT STARTED / NOT VERIFIED. AI remains advisory-only; no safety-critical vehicle control is permitted.
+
+
+## GitHub Free Quota Protection
+
+PUI89 follows a FREE-FIRST / NO-UNAPPROVED-GITHUB-ACTIONS policy. See [GitHub Free Quota Protection](docs/GITHUB_FREE_QUOTA_PROTECTION.md) and run the local standard-library guard with `python .github/scripts/audit_actions_budget.py --root .`. The guard detects automatic workflow triggers; it does not read live billing or disable Actions.
