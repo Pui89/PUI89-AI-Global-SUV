@@ -542,3 +542,16 @@ See the [PUI89 SUV Five Intelligence Workstreams 2027](docs/PUI89_SUV_FIVE_INTEL
 ## HEV Battery Flood Protection, Repairability & Mobility Continuity
 
 The [PUI89 HEV Battery Flood Protection, Repairability & Mobility Continuity Requirements v1.0](docs/PUI89_HEV_BATTERY_FLOOD_REPAIRABILITY_MOBILITY_CONTINUITY_V1.0.md) applies to the Full HEV architecture, not only BEVs. It defines HV battery flood protection, isolation and safety monitoring, water-ingress detection, read-only battery diagnostics, repairability/parts resilience and emergency mobility continuity. Status: **DOCUMENTED / PROPOSED; implementation, bench testing, vehicle integration, supplier qualification and physical validation NOT YET VERIFIED.** The 700 mm wading objective remains unvalidated; AI is advisory-only and HV work is restricted to qualified technicians.
+
+
+## HEV Flood Safety Software Prototype — Research Stage
+
+The free-first prototype adds a deterministic, advisory-only fault assessment module, synthetic fault scenarios, unit tests, a parts-risk register, a repair/mobility continuity workflow and a static dashboard:
+- [Python HEV flood assessment engine](src/pui89_suv/hev_flood_safety.py)
+- [Unit tests](tests/test_hev_flood_safety.py)
+- [Synthetic scenario fixtures](tests/fixtures/hev_flood_scenarios.json)
+- [Parts risk register template](docs/PUI89_HEV_PARTS_RISK_REGISTER_V1.0.csv)
+- [Repair and mobility continuity workflow](docs/PUI89_HEV_MOBILITY_CONTINUITY_WORKFLOW_V1.0.md)
+- [Static research dashboard](dashboard/hev-flood-repairability/index.html)
+
+The engine treats missing/stale/invalid inputs as UNKNOWN, prioritises critical simulated faults as STOP_AND_RECOVER, and never issues vehicle commands. The dashboard is a standalone demonstrator and is not connected to a vehicle. **Code and test cases are committed; test execution and results are not yet verified.** No GitHub Actions were triggered.
