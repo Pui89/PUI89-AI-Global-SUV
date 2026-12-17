@@ -45,3 +45,10 @@ All 10 independent assertions passed. These assertions checked the intended dete
 2. Execute and validate each JSON fixture against the committed module.
 3. Review Python and browser implementation independently before wider use.
 4. Obtain qualified HV, functional-safety, environmental-test and service engineering review before any physical implementation.
+
+
+## Fixture-to-engine integration coverage added
+
+A repository integration test has now been added at `tests/test_hev_flood_fixtures.py`. It loads the committed JSON fixture file, checks the synthetic-only evidence marker and unique scenario IDs, applies each fixture (including per-signal STALE status) to the committed assessment engine, and compares the actual state with the declared expected state. It also guards against presenting a synthetic NORMAL result as a safety clearance.
+
+**Status: IMPLEMENTED / NOT YET RUN.** The test file is committed on this branch, but neither this new integration test nor the repository test suite has been executed in a repository runtime. No passing test result is claimed.
