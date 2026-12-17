@@ -1,0 +1,15 @@
+{
+  "interpretation": "Software research artefacts only; no vehicle calibration, integration or physical validation.",
+  "project": "PUI89 AI Global SUV",
+  "source_type": "SYNTHETIC_SIMULATED",
+  "test_suite": "test_suv_workstreams.py",
+  "tests_failed": 0,
+  "tests_passed": 20,
+  "water_assessment": "UNKNOWN_DO_NOT_ENTER",
+  "workstreams": {
+    "WS-02": "SIMULATED_NOT_BATTERY_VALIDATED",
+    "WS-03": "SIMULATED_NOT_RIDE_VALIDATED",
+    "WS-04": "RULE_BASED_DIAGNOSTIC_NOT_ML_OR_VEHICLE_VALIDATED",
+    "WS-05": "ESTIMATE_NOT_ROUTE_OR_VEHICLE_VALIDATED"
+  }
+}
