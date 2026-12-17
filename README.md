@@ -532,7 +532,7 @@ The [PUI89 SUV Requirements Traceability & DVP&R v1.0](docs/PUI89_SUV_REQUIREMEN
 - [Global Automotive Brand Benchmark — 2026-12-11](docs/PUI89_GLOBAL_AUTOMOTIVE_BRAND_BENCHMARK_2026-12-11.md) — nine eligible non-China brands from the reported January–October 2026 global brand ranking; includes comparative research questions and mandatory media rights/origin/training gates. BYD excluded. Benchmark only; no vehicle or supplier decision changed.
 
 
-## 2027 Five Intelligence Workstreams — Proposed Addition
+## 2027 Five Intelligence Workstreams — Implementation
 
 The SUV programme adds five bounded, software-first engineering workstreams while reusing PUI89 Shared AI Core: **(1) HEV Energy Intelligence, (2) Battery & Thermal Intelligence, (3) Ride Comfort Intelligence, (4) Vehicle Digital Twin & Predictive Maintenance, and (5) Predictive Route & Energy Advisor.** These complement existing road/flood perception, 360° awareness, vibration detection, local-console and V01/V02 research; they are not duplicate products or claims of implemented features.
 
