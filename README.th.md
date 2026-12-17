@@ -356,3 +356,16 @@ Console สำหรับผู้ขับขี่ที่เสนอจะ
 ## ข้อกำหนดป้องกันน้ำท่วมแบตเตอรี่ HEV การซ่อมบำรุง และความต่อเนื่องในการเดินทาง
 
 อ่าน [PUI89 HEV Battery Flood Protection, Repairability & Mobility Continuity Requirements v1.0](docs/PUI89_HEV_BATTERY_FLOOD_REPAIRABILITY_MOBILITY_CONTINUITY_V1.0.md) ซึ่งใช้กับรถ Full HEV ไม่ใช่เฉพาะ BEV ครอบคลุมการป้องกันน้ำของแบตเตอรี่แรงดันสูง การแยกวงจรและติดตามความปลอดภัย การตรวจจับน้ำเข้า การวินิจฉัยแบตเตอรี่แบบอ่านอย่างเดียว การซ่อมและความพร้อมอะไหล่ ตลอดจนความต่อเนื่องในการเดินทางเมื่อรถใช้งานไม่ได้ สถานะ: **DOCUMENTED / PROPOSED; ยังไม่ยืนยันการ Implement, Bench Testing, Vehicle Integration, Supplier Qualification หรือ Physical Validation** เป้าหมายลุยน้ำ 700 มม. ยังไม่ผ่านการตรวจสอบ AI ให้คำแนะนำเท่านั้น และงานระบบแรงดันสูงต้องดำเนินการโดยช่างผู้มีคุณสมบัติเท่านั้น
+
+
+## ต้นแบบซอฟต์แวร์ตรวจสอบความเสี่ยงน้ำท่วม HEV — ระยะวิจัย
+
+เพิ่มต้นแบบซอฟต์แวร์แบบเริ่มจากเครื่องมือฟรี ประกอบด้วยโมดูลประเมินความผิดปกติแบบ deterministic ที่ให้คำแนะนำเท่านั้น ชุดสถานการณ์สังเคราะห์ Unit Tests ทะเบียนความเสี่ยงอะไหล่ ขั้นตอนบริการ/การเดินทางต่อเนื่อง และ Dashboard แบบ Static:
+- [Python HEV Flood Assessment Engine](src/pui89_suv/hev_flood_safety.py)
+- [Unit Tests](tests/test_hev_flood_safety.py)
+- [ชุดสถานการณ์สังเคราะห์](tests/fixtures/hev_flood_scenarios.json)
+- [ทะเบียนความเสี่ยงอะไหล่](docs/PUI89_HEV_PARTS_RISK_REGISTER_V1.0.csv)
+- [ขั้นตอนซ่อมและช่วยเหลือการเดินทาง](docs/PUI89_HEV_MOBILITY_CONTINUITY_WORKFLOW_V1.0.md)
+- [Static Research Dashboard](dashboard/hev-flood-repairability/index.html)
+
+Engine จะจัดข้อมูลที่หายไป/เก่า/ไม่ถูกต้องเป็น UNKNOWN ให้ความสำคัญกับความผิดปกติสำคัญเป็น STOP_AND_RECOVER และไม่มีคำสั่งควบคุมรถ Dashboard ไม่เชื่อมต่อรถจริง **เพิ่มโค้ดและกรณีทดสอบแล้ว แต่ยังไม่ได้ยืนยันผลการรัน Tests** ไม่มีการเรียกใช้ GitHub Actions
