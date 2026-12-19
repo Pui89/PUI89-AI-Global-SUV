@@ -542,3 +542,8 @@ See the [PUI89 SUV Five Intelligence Workstreams 2027](docs/PUI89_SUV_FIVE_INTEL
 ## Vehicle Dynamics & Electrified Drivetrain Engineering — 2026-12-17
 
 The five approved engineering packages **SUV-D01 Intelligent Torque Distribution, SUV-D02 Predictive Vehicle Dynamics, SUV-D03 Battery & Motor Thermal Intelligence, SUV-D04 Adaptive Regenerative Braking, and SUV-D05 Terrain-Aware Energy Optimization** are specified in the [bilingual engineering work-package document](docs/PUI89_SUV_DYNAMICS_AND_ELECTRIFIED_DRIVETRAIN_WORK_PACKAGES_V1.0.md). They map onto existing WS-01–WS-05; they do not create duplicate AI workstreams or products. The current RWD Full HEV-first decision remains unchanged; future E-AWD is conditional. PUI89 AI remains advisory/read-only with no actuator command path. Document status: DOCUMENTED / SPECIFIED; software implementation, tests, physical integration and validation are not claimed by this document.
+
+
+## Natural Rubber × AI & Robotics Integration
+
+- [Natural Rubber Integration — AI Global SUV](docs/materials/PUI89_NATURAL_RUBBER_INTEGRATION_SUV_20261219.md) — proposed material applications, existing research-topic mapping, physical/AI interfaces, test metrics, evidence gates and validation boundaries. **DOCUMENTED / PROPOSED; no material tests or product validation are claimed.**
