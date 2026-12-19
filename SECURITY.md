@@ -1,21 +1,47 @@
-# Security Policy
+# AI Global SUV — Security Policy
 
-## Scope
+**Status:** DOCUMENTED baseline; implementation and verification must be evidenced separately.  
+**Applies to:** software, AI models, data, APIs, sensors, firmware, hardware interfaces, development tools and operational processes in this repository.
 
-This repository is an early-stage software research scaffold. It is not connected to a physical vehicle and must not be used as an autonomous-driving or vehicle-control system.
+## Security objectives
+- Confidentiality, integrity, availability, privacy and physical safety.
+- Least privilege, authenticated identity, minimized attack surface and secure updates.
+- Fail-safe behavior under uncertain, missing, stale, corrupted or unauthenticated inputs.
+- Traceable security decisions and honest evidence status.
 
-## Reporting a vulnerability
+## Product/repository-specific requirements
+Strictly segregate infotainment/telematics from vehicle control; no cloud-to-actuator path; authenticate diagnostics; signed ECU/software updates; validate sensor freshness/calibration; AI risk/perception is advisory unless separately safety-engineered and validated.
 
-Do not publish exploitable details in a public issue. Use GitHub private vulnerability reporting if enabled. Otherwise contact the repository owner privately through an appropriate GitHub channel.
+## Mandatory controls
+1. Maintain an asset, interface, data-flow and trust-boundary inventory.
+2. Threat-model remote/local access, credential compromise, malicious inputs, supply-chain compromise, denial of service, privacy leakage and physical consequences.
+3. Require authentication for privileged and remote operations; use least privilege and remove default/shared credentials.
+4. Verify integrity of code, firmware, model weights, configurations, calibration files and data manifests.
+5. Use signed updates and secure recovery where supported; prevent unauthorized downgrade/replay.
+6. Segment safety-critical control from user, guest, diagnostic and cloud-facing networks.
+7. Keep secrets out of source, logs, public issues and build artifacts; define key rotation/revocation.
+8. Maintain an SBOM and review dependency vulnerabilities, provenance and licenses.
+9. Validate and bound all external inputs; test malformed, oversized, stale, replayed, spoofed and contradictory data.
+10. Log security-relevant events without secrets or unnecessary personal data.
+11. Define privacy purpose, minimization, retention, access and deletion.
+12. Define incident response, patching, recovery and vulnerability disclosure.
+13. AI outputs must not replace independent safety interlocks or authorize unsafe physical actions.
+14. Loss of network, sensor trust, model integrity or authorization must lead to a defined safe/degraded state.
 
-Include the affected component or commit, impact, reproduction conditions, and a safe minimal proof of concept. Do not include secrets, personal data, or unsafe instructions.
+## Verification and release gate
+Record the exact commit/build, component versions, procedure, environment, expected/actual results, logs and limitations. Use the evidence states DOCUMENTED → IMPLEMENTED → TESTED → VALIDATED. Missing evidence is NOT YET VERIFIED / UNKNOWN, never PASS. A release must not claim security readiness while critical findings remain unresolved.
 
-## Security expectations
+## Cost and operational constraints
+Prefer local/offline and zero-cost checks. Do not introduce paid cloud, paid scanners, GitHub Actions usage, deployment or external data transfer without explicit approval. Never commit credentials, private sensor media or personal data.
 
-- Never commit tokens, passwords, private keys, or personal data.
-- Review dependencies, licenses, and provenance before adoption.
-- Validate external and simulated inputs.
-- Use least-privilege permissions and protect the default branch.
-- Require review and passing checks before merging where settings permit.
-- Treat model-generated content as untrusted input.
-- No physical vehicle, actuator, or road testing is in scope.
+## Incident handling
+Check the vendor's official advisory and exact affected-version matrix. Prioritize actively exploited exposed assets; isolate exposure where safe; preserve evidence; patch using supported guidance; rotate secrets if compromise is suspected; verify remediation. A patch does not prove that prior compromise did not occur.
+
+## References
+- NISTIR 8259A — IoT Device Cybersecurity Capability Core Baseline.
+- NIST SP 800-193 — Platform Firmware Resiliency Guidelines.
+- NIST SP 800-218 — Secure Software Development Framework.
+- CISA Secure by Design guidance.
+- OWASP ASVS / IoT Security Guidance, as applicable.
+
+This policy is a requirements document, not evidence of implementation, testing, certification or production deployment.
