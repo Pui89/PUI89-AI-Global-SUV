@@ -267,7 +267,9 @@ def validate_result(result: SimulationResult, *, tolerance_kwh: float = 1e-9) ->
             )
         ),
         "synthetic_source_tag": result.source_type == "SYNTHETIC_SIMULATED",
-        "advisory_only_scope": "No vehicle" in " ".join(result.limitations),
+        "advisory_only_scope": any(
+            "must never command vehicle actuators" in item for item in result.limitations
+        ),
     }
     return {
         "status": "PASS_NUMERICAL_CHECKS" if all(checks.values()) else "FAIL",
