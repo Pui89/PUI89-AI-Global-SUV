@@ -2,6 +2,17 @@
 
 [English](README.md) · [ภาษาไทย](README.th.md)
 
+## Preliminary dimensions & mass targets — 2026-12-26
+
+**Status: PROPOSED / NOT ENGINEERING-VALIDATED.**
+- **External envelope:** 4,900 × 1,950 × 1,800 mm (L × W × H)
+- **Empty / ready mass:** 1,700–2,100 kg curb-mass target
+- **Payload:** 450–600 kg payload target (occupants + luggage + accessories)
+- **Gross / maximum:** 2,300–2,700 kg gross-vehicle-mass design range
+
+Curb mass and payload must reconcile to the selected gross-vehicle-mass target for each configuration. Advisory AI vehicle concept; no platform, crash rating, homologation or production specification is established. These are planning values only, not final CAD, verified BOM mass, certified ratings or test results. See the [controlled six-product baseline](https://github.com/Pui89/Pui89.github.io/blob/feat/shared-six-product-dimension-mass-baseline-20261226/docs/PUI89_SIX_PRODUCT_PRELIMINARY_DIMENSION_MASS_BASELINE_2026-12-26.md) for shared definitions and verification gates.
+
+
 
 **Engineering a global-market SUV concept around original PUI89 vehicle intelligence, human-centred safety and evidence-led development.**
 
