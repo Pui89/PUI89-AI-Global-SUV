@@ -10,7 +10,7 @@
 - **Payload:** 450–600 kg payload target (occupants + luggage + accessories)
 - **Gross / maximum:** 2,300–2,700 kg gross-vehicle-mass design range
 
-Curb mass and payload must reconcile to the selected gross-vehicle-mass target for each configuration. Advisory AI vehicle concept; no platform, crash rating, homologation or production specification is established. These are planning values only, not final CAD, verified BOM mass, certified ratings or test results. See the [controlled six-product baseline](https://github.com/Pui89/Pui89.github.io/blob/main/docs/PUI89_SIX_PRODUCT_PRELIMINARY_DIMENSION_MASS_BASELINE_2026-12-26.md) for shared definitions and verification gates.
+Curb mass and payload must reconcile to the selected gross-vehicle-mass target for each configuration. Advisory AI vehicle concept; no platform, crash rating, homologation or production specification is established. These are planning values only, not final CAD, verified BOM mass, certified ratings or test results. See the [controlled six-product baseline](https://github.com/Pui89/Pui89.github.io/blob/feat/shared-six-product-dimension-mass-baseline-20261226/docs/PUI89_SIX_PRODUCT_PRELIMINARY_DIMENSION_MASS_BASELINE_2026-12-26.md) for shared definitions and verification gates.
 
 
 
