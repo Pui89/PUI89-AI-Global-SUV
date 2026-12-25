@@ -1,5 +1,10 @@
 # PUI89 AI Global SUV
 
+## 360° Engineering — Seven Mandatory Gates
+
+Product-specific engineering workflow covering component/datasheet verification, origin and usage rights, circuit/PCB, CAD, firmware, simulation/testing and physical validation: [Open implementation record](docs/engineering/PUI89_AI_GLOBAL_SUV_360_ENGINEERING_IMPLEMENTATION_20261226.md). **DOCUMENTED; gate evidence and physical implementation remain NOT YET VERIFIED.**
+
+
 [English](README.md) · [ภาษาไทย](README.th.md)
 
 
