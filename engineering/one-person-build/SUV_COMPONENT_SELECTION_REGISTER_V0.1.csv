@@ -1,0 +1,17 @@
+line_id,subsystem,function,minimum_selection_requirements,manufacturer,exact_mpn,quantity,unit_mass_kg,price,quote_date,datasheet_url,country_of_origin,manufacturing_site,ownership_screen,material_or_chemistry,certification_or_standard,lifecycle_status,commercial_rights,verification_method,status
+SUV-BOM-001,Powertrain,Petrol engine,Full HEV compatibility emissions market service and durability,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,Powertrain bench and vehicle validation,HOLD
+SUV-BOM-002,Powertrain,Hybrid motor-generator,RWD Full HEV topology torque speed thermal efficiency,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,Dyno and integration tests,HOLD
+SUV-BOM-003,Powertrain,Transmission,Engine/motor coupling ratios durability lubrication and controls,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,Dyno and durability tests,HOLD
+SUV-BOM-004,Energy,HV battery pack,Cell provenance capacity power thermal crash and serviceability,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,Electrical/thermal/abuse tests,HOLD
+SUV-BOM-005,Energy,Inverter and power electronics,Voltage current efficiency EMC cooling diagnostics,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,Electrical and thermal tests,HOLD
+SUV-BOM-006,Future E-AWD,Front e-axle option,Mass package torque thermal and fail-safe compatibility,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,Future feasibility study only,HOLD
+SUV-BOM-007,Chassis,Frame/body structure,Crash load paths stiffness corrosion joining repairability,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,Structural and crash validation,HOLD
+SUV-BOM-008,Chassis,Suspension and steering,Load capacity kinematics durability ride handling service,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,K&C and vehicle tests,HOLD
+SUV-BOM-009,Chassis,Brake system,Vehicle mass energy fade ABS/ESC interfaces and redundancy,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,Brake and safety tests,HOLD
+SUV-BOM-010,Chassis,Wheels and tyres,Load/speed rating market legality grip and water evacuation,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,Tire and vehicle tests,HOLD
+SUV-BOM-011,Thermal,Engine/battery/inverter cooling,Heat loads coolant compatibility corrosion and service,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,Thermal chamber/vehicle tests,HOLD
+SUV-BOM-012,Water,Seals/drainage/underbody protection,Ingress exposure materials corrosion and serviceability,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,Ingress and corrosion tests,HOLD
+SUV-BOM-013,ADAS,Sensors and cleaning hardware,Field of view calibration environmental limits and diagnostics,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,Sensor validation,HOLD
+SUV-BOM-014,Compute,Vehicle AI compute,Workload latency power thermal cybersecurity lifecycle,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,Workload/thermal/security tests,HOLD
+SUV-BOM-015,Electrical,HV/LV harness and connectors,Isolation current EMC environmental and service ratings,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,Electrical/EMC tests,HOLD
+SUV-BOM-016,Safety,Occupant and vehicle safety systems,Applicable market standards fail-safe and diagnostic coverage,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,Regulatory and safety validation,HOLD
