@@ -1,0 +1,19 @@
+input_id,domain,required_input,unit_or_format,source_required,acceptance_or_closure_rule,status,owner,dependency,evidence_reference,notes
+SUV-CAD-001,Vehicle package,Vehicle class/segment and target markets,approved statement,Founder-approved requirements,Scope consistent across master documents,HOLD,Founder,Market/ODD decision,,No package dimensions assumed
+SUV-CAD-002,Vehicle package,Overall length,width,height,mm,Approved package study,Approved values with tolerance and source,HOLD,Vehicle engineering,001,,Not specified in authoritative blueprint
+SUV-CAD-003,Vehicle package,Wheelbase and front/rear track,mm,Chassis/vehicle dynamics study,Package and dynamics review,HOLD,Vehicle engineering,002,,Not specified
+SUV-CAD-004,Vehicle package,Ground clearance and approach/departure/breakover,mm/degrees,Use-case and vehicle study,Defined test method and target,HOLD,Vehicle engineering,002,,Not inferred from 700 mm wading target
+SUV-CAD-005,Occupant package,Seat H-point,eye ellipse,legroom,headroom,mm,Ergonomic package study,Five-seat package review,HOLD,Vehicle engineering,002,,Five-seat direction only
+SUV-CAD-006,Cargo package,Cargo volume and access,litres/mm,Customer requirements,Measured CAD volume and access study,HOLD,Vehicle engineering,002,,TBD
+SUV-CAD-007,Chassis,Frame/body architecture and load paths,design definition,Structural engineering,Load cases and repair/crash concept,HOLD,Structural engineering,002,,No platform selected
+SUV-CAD-008,Powertrain,RWD Full HEV engine/motor/transmission envelopes,mm/interfaces,Official manufacturer datasheets,Selected topology and complete package fit,HOLD,Powertrain engineering,002,,Engine and motor unselected
+SUV-CAD-009,Powertrain,Future E-AWD front e-axle reserved envelope,mm/interfaces,Feasibility trade study,Prove no compromise to Series 1,HOLD,Powertrain engineering,008,,Future derivative only
+SUV-CAD-010,Energy,HV battery envelope/mass/thermal,mm/kg/W,Selected cell/module datasheets,Crash, thermal and service review,HOLD,Electrical engineering,008,,Chemistry/capacity TBD
+SUV-CAD-011,Thermal,Cooling modules and airflow,mm/W/flow,Heat-load calculations,Verified thermal margins,HOLD,Thermal engineering,008,,TBD
+SUV-CAD-012,Vehicle dynamics,Axle loads,CoG,inertia and suspension hardpoints,kg/mm/kgm2,Mass model and calculations,Vehicle dynamics review,HOLD,Vehicle engineering,002;008,,TBD
+SUV-CAD-013,Chassis,Steering/brake/tyre envelopes,mm/interfaces,Official datasheets and calculations,Geometry and performance review,HOLD,Chassis engineering,012,,TBD
+SUV-CAD-014,Water management,700 mm target interfaces and protected zones,mm/requirements,Hazard analysis and ingress study,Controlled test plan and pass criteria,HOLD,Vehicle engineering,002;007,,Target only not validated
+SUV-CAD-015,Electrical,HV/LV harness routes and service disconnect,mm/A/V,Electrical architecture,Isolation, EMC and service review,HOLD,Electrical engineering,008;010,,TBD
+SUV-CAD-016,Sensing,Sensor FOV/mounting/cleaning/calibration,deg/mm/interfaces,Sensor datasheets and coverage study,No blind-zone or calibration claim without evidence,HOLD,ADAS engineering,002,,Candidates only
+SUV-CAD-017,Manufacturing,Datums/GD&T/material/process,controlled drawing,DFMA and supplier data,Released drawing review,HOLD,Manufacturing engineering,002;007,,No drawings released
+SUV-CAD-018,Validation,Digital mock-up/interference/tolerance/mass analysis,report,Controlled CAD assembly,Independent review and evidence,HOLD,Verification engineering,002-017,,Blocked by package inputs
