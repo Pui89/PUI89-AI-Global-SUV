@@ -30,3 +30,33 @@ class SafetyTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+    def test_boolean_confidence_is_rejected(self):
+        item = Observation("sensor", "2026-11-06T09:00:00+00:00", 1,
+                           quality="good", provenance="sensor-log",
+                           integrity_ok=True, confidence=True)
+        ok, reason = validate_observation(item)
+        self.assertFalse(ok)
+        self.assertEqual(reason, "confidence_out_of_range")
+
+    def test_malformed_integrity_flag_fails_closed(self):
+        item = Observation("sensor", "2026-11-06T09:00:00+00:00", 1,
+                           quality="good", provenance="sensor-log",
+                           integrity_ok="true")
+        self.assertFalse(validate_observation(item)[0])
+
+    def test_boolean_proposal_confidence_is_rejected(self):
+        item = ActionProposal("display warning", "review condition",
+                              evidence_refs=("case-1",), confidence=True)
+        self.assertFalse(validate_proposal(item)[0])
+
+    def test_non_boolean_human_approval_flag_is_rejected(self):
+        item = ActionProposal("display warning", "review condition",
+                              evidence_refs=("case-1",), human_approval_required="yes")
+        self.assertFalse(validate_proposal(item)[0])
+
+    def test_invalid_freshness_limits_fail_closed(self):
+        for limit in (True, -1, 1.5, "10"):
+            with self.subTest(limit=limit):
+                self.assertFalse(is_fresh("2026-11-06T09:00:00+00:00", limit, self.now))
